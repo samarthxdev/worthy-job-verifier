@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>worthy. — Know if it's worth it.</title>
+    <meta name="description" content="Before you apply, know if it's worth it. Worthy checks safety, salary, and candidate fit.">
+    
+    <!-- Modern Fonts & FontAwesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Dedicated Worthy SaaS Stylesheet -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/worthy.css') }}">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Navigation Header -->
+        <header class="main-header">
+            <a href="/" class="brand-logo">
+                worthy<span class="brand-dot">.</span>
+                <span class="brand-tagline">Know if it's worth it.</span>
+            </a>
+            <nav class="header-nav">
+                <a href="#how-it-works" class="nav-link">How it works</a>
+                <a href="#tools" class="nav-link">Tools</a>
+                <button class="cta-button-nav" onclick="scrollToInput()">Check a job →</button>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <h1 class="hero-title">Before you apply,<br>know if it's worth it.</h1>
+            <p class="hero-subtitle">
+                Worthy checks a job's safety, salary, legitimacy, and candidate fit before you apply.
+            </p>
+        </section>
+
+        <!-- Main Unified Input Experience Card -->
+        <section class="unified-input-card" id="check-job-card">
+            <h3 class="input-header-title"><i class="fa-solid fa-sparkles" style="color:#9333EA;"></i> Check a job</h3>
+            <p style="color:var(--worthy-text-muted); font-size:0.95rem; margin-bottom:16px;">Paste a job link, description, PDF, or screenshot below.</p>
+
+            <!-- Mode Selector Pills -->
+            <div class="input-mode-pills">
+                <button type="button" class="mode-pill active" id="input-mode-text-btn" onclick="switchInputMode('text')">
+                    <i class="fa-solid fa-paste"></i> Paste Text
+                </button>
+                <button type="button" class="mode-pill" id="input-mode-url-btn" onclick="switchInputMode('url')">
+                    <i class="fa-solid fa-link"></i> Job Link
+                </button>
+                <button type="button" class="mode-pill" id="input-mode-doc-btn" onclick="switchInputMode('doc')">
+                    <i class="fa-solid fa-file-pdf"></i> PDF / Doc
+                </button>
+                <button type="button" class="mode-pill" id="input-mode-img-btn" onclick="switchInputMode('img')">
+                    <i class="fa-solid fa-image"></i> Screenshot
+                </button>
+            </div>
+
+            <form id="decision-form" onsubmit="handleDecisionSubmit(event)">
+                <!-- Text Container -->
+                <div id="mode-input-text-container">
+                    <textarea name="job_text" id="decision-job-text" class="main-textarea" rows="6" placeholder="Paste anything here... job description, email offer, or listing text"></textarea>
+                </div>
+
+                <!-- URL Container -->
+                <div id="mode-input-url-container" class="hidden">
+                    <input type="url" id="decision-job-url" class="main-url-input" placeholder="https://careers.company.com/jobs/12345...">
+                </div>
+
+                <!-- Document Upload Container -->
+                <div id="mode-input-doc-container" class="hidden">
+                    <div class="dropzone-box" onclick="document.getElementById('decision-job-doc').click()">
+                        <i class="fa-solid fa-cloud-arrow-up dropzone-icon"></i>
+                        <p style="font-size:1.05rem; font-weight:700;">Drop your job PDF, DOCX, or TXT here</p>
+                        <p style="font-size:0.88rem; color:var(--worthy-text-muted); margin-top:4px;">Click to browse files</p>
+                        <input type="file" id="decision-job-doc" accept=".pdf,.docx,.txt" style="display:none;" onchange="updateFileLabel(this, 'doc-file-name')">
+                        <p id="doc-file-name" style="font-weight:700; color:#9333EA; margin-top:8px;"></p>
+                    </div>
+                </div>
+
+                <!-- Image Upload Container -->
+                <div id="mode-input-img-container" class="hidden">
+                    <div class="dropzone-box" onclick="document.getElementById('decision-job-img').click()">
+                        <i class="fa-solid fa-file-image dropzone-icon"></i>
+                        <p style="font-size:1.05rem; font-weight:700;">Drop a job screenshot or image poster here</p>
+                        <p style="font-size:0.88rem; color:var(--worthy-text-muted); margin-top:4px;">PNG, JPG, WEBP formats supported</p>
+                        <input type="file" id="decision-job-img" accept=".png,.jpg,.jpeg,.webp" style="display:none;" onchange="updateFileLabel(this, 'img-file-name')">
+                        <p id="img-file-name" style="font-weight:700; color:#9333EA; margin-top:8px;"></p>
+                    </div>
+                </div>
+
+                <!-- Optional Candidate Resume Ingestion -->
+                <div style="margin-top:24px; padding-top:20px; border-top:1px solid var(--worthy-border);">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                        <label style="font-size:0.9rem; font-weight:700;"><i class="fa-solid fa-user-check" style="color:#9333EA;"></i> Your profile & resume (optional)</label>
+                        <span style="font-size:0.8rem; color:var(--worthy-text-muted);">Compares your skills & experience</span>
+                    </div>
+                    <textarea name="candidate_text" id="decision-cand-text" class="main-textarea" rows="3" placeholder="Paste your resume text or skills here to evaluate candidate fit..."></textarea>
+                </div>
+
+                <button type="submit" class="check-job-btn" id="main-check-btn">
+                    Check this job →
+                </button>
+            </form>
+        </section>
+
+        <!-- Loading State Indicator (Hidden by default) -->
+        <div id="worthy-loading-state" class="hidden" style="text-align:center; padding:40px; background:white; border-radius:24px; margin-bottom:48px; border:1px solid var(--worthy-border);">
+            <i class="fa-solid fa-circle-notch fa-spin" style="font-size:2.5rem; color:#9333EA; margin-bottom:16px;"></i>
+            <h3 style="font-size:1.5rem; font-weight:700; margin-bottom:8px;">Checking your job...</h3>
+            <p style="color:var(--worthy-text-muted); font-size:0.95rem;">Reading the opportunity, verifying safety, checking salary, and evaluating candidate fit.</p>
+        </div>
+
+        <!-- Result Display Card (Hidden by default) -->
+        <section id="decision-result-panel" class="result-card-container hidden">
+            <div style="font-size:0.85rem; font-weight:800; letter-spacing:1.8px; text-transform:uppercase; color:var(--worthy-text-light); margin-bottom:12px;">WORTHY'S ANSWER</div>
+
+            <!-- Job Title & Company Header -->
+            <div style="margin-bottom:20px;">
+                <h2 id="pass-job-title" style="font-size:2rem; font-weight:800; color:var(--worthy-text-main);">Software Engineer</h2>
+                <p id="pass-company-location" style="font-size:1.05rem; color:var(--worthy-text-muted); font-weight:500;">TechCorp | Remote</p>
+            </div>
+
+            <!-- Primary Verdict Banner -->
+            <div class="verdict-banner-worthy verdict-apply" id="decision-verdict-banner">
+                <i class="fa-solid fa-circle-check" id="decision-verdict-icon" style="font-size:2.2rem;"></i>
+                <div>
+                    <h2 id="decision-verdict-text" style="font-size:2rem; font-weight:800;">🟢 WORTH APPLYING</h2>
+                    <p id="verdict-subtitle-text" style="font-size:0.95rem; font-weight:500;">High safety, strong candidate fit, and fair compensation.</p>
+                </div>
+            </div>
+
+            <!-- Three Core Dimensions Grid (Safety, Your Fit, Salary) -->
+            <div class="three-dimensions-grid">
+                <div class="dimension-card">
+                    <div style="font-size:0.88rem; font-weight:800; color:var(--worthy-text-muted); text-transform:uppercase; margin-bottom:8px;"><i class="fa-solid fa-shield-check" style="color:#166534;"></i> Safety</div>
+                    <div class="dimension-score" id="dim-trust" style="color:#15803D;">91</div>
+                    <div style="font-size:0.88rem; color:var(--worthy-text-muted); margin-top:4px;">Is this job safe?</div>
+                </div>
+
+                <div class="dimension-card">
+                    <div style="font-size:0.88rem; font-weight:800; color:var(--worthy-text-muted); text-transform:uppercase; margin-bottom:8px;"><i class="fa-solid fa-user-check" style="color:#6B21A8;"></i> Your Fit</div>
+                    <div class="dimension-score" id="dim-fit" style="color:#6B21A8;">87%</div>
+                    <div style="font-size:0.88rem; color:var(--worthy-text-muted); margin-top:4px;">Is this job for you?</div>
+                </div>
+
+                <div class="dimension-card">
+                    <div style="font-size:0.88rem; font-weight:800; color:var(--worthy-text-muted); text-transform:uppercase; margin-bottom:8px;"><i class="fa-solid fa-coins" style="color:#854D0E;"></i> Salary</div>
+                    <div class="dimension-score" id="dim-salary" style="color:#854D0E; font-size:1.6rem;">Rs. 12–15 LPA</div>
+                    <div style="font-size:0.88rem; color:var(--worthy-text-muted); margin-top:4px;" id="salary-position-badge">Within expected range</div>
+                </div>
+            </div>
+
+            <!-- Short Why Summary Section -->
+            <div style="margin-bottom:24px; padding:20px; background:var(--worthy-bg); border-radius:14px;">
+                <h4 style="font-size:1rem; font-weight:800; margin-bottom:8px;"><i class="fa-solid fa-circle-info"></i> WHY?</h4>
+                <ul id="short-why-list" style="font-size:0.95rem; padding-left:20px; line-height:1.6; color:var(--worthy-text-main);">
+                    <li>Company information checks out.</li>
+                    <li>Candidate profile matches required skills.</li>
+                    <li>Advertised compensation falls within market expected range.</li>
+                </ul>
+            </div>
+
+            <!-- Short What Should I Do Section -->
+            <div style="padding:24px; background:var(--worthy-purple); color:var(--worthy-purple-text); border-radius:18px; margin-bottom:24px;">
+                <h4 style="font-size:1.05rem; font-weight:800; margin-bottom:6px;"><i class="fa-solid fa-compass"></i> WHAT SHOULD I DO?</h4>
+                <p id="action-engine-primary-text" style="font-size:1rem; font-weight:500;">Apply. Your profile matches this role strongly and no safety risks were detected.</p>
+            </div>
+
+            <!-- Single Primary Control to View Full Analysis -->
+            <button class="check-job-btn" onclick="toggleAccordion('full-analysis-drawer')" style="background:var(--worthy-bg); color:var(--worthy-text-main); border:1.5px solid var(--worthy-border); margin-bottom:12px; font-weight:700;">
+                <span>View full analysis →</span>
+            </button>
+
+            <div id="full-analysis-drawer" class="hidden" style="margin-top:16px;">
+                <!-- What Would Change Our Answer? Collapsible Accordion -->
+                <button class="accordion-toggle-btn" onclick="toggleAccordion('actions-details-box')" style="background:var(--worthy-yellow); color:var(--worthy-yellow-text); border:none; margin-bottom:8px;">
+                    <span><i class="fa-solid fa-lightbulb"></i> What would change our answer?</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div id="actions-details-box" class="hidden" style="padding:20px; background:white; border:1px solid var(--worthy-border); border-radius:14px; margin-bottom:12px;">
+                    <ul id="actions-list-container" style="font-size:0.95rem; padding-left:20px; line-height:1.6;">
+                        <li>Confirm recruiter details directly on the company website.</li>
+                    </ul>
+                </div>
+
+                <!-- Evidence Details Collapsible Accordion -->
+                <button class="accordion-toggle-btn" onclick="toggleAccordion('evidence-details-box')" style="background:var(--worthy-bg); border-color:var(--worthy-border); margin-bottom:8px;">
+                    <span><i class="fa-solid fa-magnifying-glass"></i> Why do we think this? (Evidence details)</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div id="evidence-details-box" class="hidden" style="padding:20px; background:white; border:1px solid var(--worthy-border); border-radius:14px; margin-bottom:12px;">
+                    <div id="evidence-list-container">
+                        <p style="font-size:0.9rem; color:var(--worthy-text-muted);">Official domain verified. No application fees detected. Skills match candidate profile.</p>
+                    </div>
+                </div>
+
+                <!-- Job Passport & External Verification Collapsible Accordion -->
+                <button class="accordion-toggle-btn" onclick="toggleAccordion('passport-details-box')" style="background:var(--worthy-bg); border-color:var(--worthy-border); margin-bottom:8px;">
+                    <span><i class="fa-solid fa-id-card"></i> Job Passport & External Verification</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div id="passport-details-box" class="hidden" style="padding:20px; background:white; border:1px solid var(--worthy-border); border-radius:14px;">
+                    <p><strong>Passport ID:</strong> <span id="pass-id">PASSPORT-1001</span> | <strong>Date:</strong> <span id="pass-date">26 Aug 2026</span></p>
+                    <p style="margin-top:6px;"><strong>Recruiter Classification:</strong> <span id="pass-recruiter-type">DIRECT EMPLOYER</span></p>
+                </div>
+            </div>
+
+            <!-- Check Another Job Button -->
+            <button class="check-job-btn" style="margin-top:28px; background:transparent; border:2px solid var(--worthy-text-main); color:var(--worthy-text-main);" onclick="scrollToInput()">
+                Check another job →
+            </button>
+        </section>
+
+        <!-- Secondary Tools Showcase Section -->
+        <section style="padding:40px 0;" id="tools">
+            <div style="text-align:center; margin-bottom:32px;">
+                <h2 style="font-size:2.2rem; font-weight:800; margin-bottom:8px;">More ways to check</h2>
+                <p style="color:var(--worthy-text-muted); font-size:1.05rem;">Focused standalone tools for individual job and salary parameters.</p>
+            </div>
+
+            <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;">
+                <!-- Tool 1: Resume Parser -->
+                <div style="background:white; border:1px solid var(--worthy-border); border-radius:20px; padding:28px; display:flex; flex-direction:column; justify-space-between;">
+                    <div>
+                        <div style="width:48px; height:48px; border-radius:12px; background:var(--worthy-purple); color:var(--worthy-purple-text); display:flex; align-items:center; justify-content:center; font-size:1.3rem; margin-bottom:16px;">
+                            <i class="fa-solid fa-file-user"></i>
+                        </div>
+                        <h3 style="font-size:1.2rem; font-weight:800; margin-bottom:8px;">Resume Parser</h3>
+                        <p style="color:var(--worthy-text-muted); font-size:0.95rem; margin-bottom:20px;">Build your Worthy profile from your resume to evaluate role fit.</p>
+                    </div>
+                    <button class="accordion-toggle-btn" style="margin-top:auto;" onclick="toggleAccordion('tool-resume-drawer')">
+                        <span>Open tool</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div id="tool-resume-drawer" class="hidden" style="margin-top:16px; padding-top:16px; border-top:1px solid var(--worthy-border);">
+                        <form id="standalone-resume-form" onsubmit="handleStandaloneResume(event)">
+                            <textarea id="tool-resume-text" class="main-textarea" rows="4" placeholder="Paste resume text or profile..." style="font-size:0.9rem; margin-bottom:12px;"></textarea>
+                            <button type="submit" class="check-job-btn" style="padding:12px; font-size:0.95rem; margin-top:0;">Parse Resume</button>
+                        </form>
+                        <div id="tool-resume-result" class="hidden" style="margin-top:12px; font-size:0.9rem; background:var(--worthy-bg); padding:12px; border-radius:10px;"></div>
+                    </div>
+                </div>
+
+                <!-- Tool 2: Salary Checker -->
+                <div style="background:white; border:1px solid var(--worthy-border); border-radius:20px; padding:28px; display:flex; flex-direction:column; justify-space-between;">
+                    <div>
+                        <div style="width:48px; height:48px; border-radius:12px; background:var(--worthy-yellow); color:var(--worthy-yellow-text); display:flex; align-items:center; justify-content:center; font-size:1.3rem; margin-bottom:16px;">
+                            <i class="fa-solid fa-calculator"></i>
+                        </div>
+                        <h3 style="font-size:1.2rem; font-weight:800; margin-bottom:8px;">Salary Checker</h3>
+                        <p style="color:var(--worthy-text-muted); font-size:0.95rem; margin-bottom:20px;">See what a role is likely worth based on experience level.</p>
+                    </div>
+                    <button class="accordion-toggle-btn" style="margin-top:auto;" onclick="toggleAccordion('tool-salary-drawer')">
+                        <span>Open tool</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div id="tool-salary-drawer" class="hidden" style="margin-top:16px; padding-top:16px; border-top:1px solid var(--worthy-border);">
+                        <form id="standalone-salary-form" onsubmit="handleStandaloneSalary(event)">
+                            <input type="number" step="0.5" id="tool-sal-exp" class="main-url-input" placeholder="Years of Experience (e.g. 3)" style="font-size:0.9rem; margin-bottom:8px;" required>
+                            <button type="submit" class="check-job-btn" style="padding:12px; font-size:0.95rem; margin-top:0;">Check Market Salary</button>
+                        </form>
+                        <div id="tool-salary-result" class="hidden" style="margin-top:12px; font-size:0.9rem; background:var(--worthy-bg); padding:12px; border-radius:10px;"></div>
+                    </div>
+                </div>
+
+                <!-- Tool 3: Fake Job Checker -->
+                <div style="background:white; border:1px solid var(--worthy-border); border-radius:20px; padding:28px; display:flex; flex-direction:column; justify-space-between;">
+                    <div>
+                        <div style="width:48px; height:48px; border-radius:12px; background:var(--worthy-green); color:var(--worthy-green-text); display:flex; align-items:center; justify-content:center; font-size:1.3rem; margin-bottom:16px;">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3 style="font-size:1.2rem; font-weight:800; margin-bottom:8px;">Fake Job Checker</h3>
+                        <p style="color:var(--worthy-text-muted); font-size:0.95rem; margin-bottom:20px;">Look for suspicious signals or fraud patterns in a listing.</p>
+                    </div>
+                    <button class="accordion-toggle-btn" style="margin-top:auto;" onclick="toggleAccordion('tool-fake-drawer')">
+                        <span>Open tool</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div id="tool-fake-drawer" class="hidden" style="margin-top:16px; padding-top:16px; border-top:1px solid var(--worthy-border);">
+                        <form id="standalone-fake-form" onsubmit="handleStandaloneFake(event)">
+                            <input type="text" id="tool-fake-title" class="main-url-input" placeholder="Job Title" style="font-size:0.9rem; margin-bottom:8px;" required>
+                            <input type="text" id="tool-fake-company" class="main-url-input" placeholder="Company Name" style="font-size:0.9rem; margin-bottom:8px;" required>
+                            <button type="submit" class="check-job-btn" style="padding:12px; font-size:0.95rem; margin-top:0;">Audit Safety</button>
+                        </form>
+                        <div id="tool-fake-result" class="hidden" style="margin-top:12px; font-size:0.9rem; background:var(--worthy-bg); padding:12px; border-radius:10px;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section style="padding:64px 0; text-align:center;" id="how-it-works">
+            <h2 style="font-size:2.5rem; font-weight:800; margin-bottom:12px;">How Worthy works</h2>
+            <p style="color:var(--worthy-text-muted); font-size:1.1rem;">Three simple steps to make confident job decisions.</p>
+
+            <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:36px; margin-top:48px;">
+                <div>
+                    <div style="font-size:3.2rem; font-weight:800; color:#E9D5FF; line-height:1; margin-bottom:14px;">01</div>
+                    <h4 style="font-size:1.25rem; font-weight:700; margin-bottom:8px;">Bring the job</h4>
+                    <p style="color:var(--worthy-text-muted); font-size:0.95rem;">Paste a link, description, PDF, or screenshot from any site.</p>
+                </div>
+                <div>
+                    <div style="font-size:3.2rem; font-weight:800; color:#E9D5FF; line-height:1; margin-bottom:14px;">02</div>
+                    <h4 style="font-size:1.25rem; font-weight:700; margin-bottom:8px;">Worthy checks it</h4>
+                    <p style="color:var(--worthy-text-muted); font-size:0.95rem;">We verify safety, check salary fairness, and evaluate candidate fit.</p>
+                </div>
+                <div>
+                    <div style="font-size:3.2rem; font-weight:800; color:#E9D5FF; line-height:1; margin-bottom:14px;">03</div>
+                    <h4 style="font-size:1.25rem; font-weight:700; margin-bottom:8px;">Know if it's worth it</h4>
+                    <p style="color:var(--worthy-text-muted); font-size:0.95rem;">Get a clear recommendation and action plan before applying.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer style="border-top:1px solid var(--worthy-border); padding:48px 0 24px 0; display:flex; justify-content:space-between; color:var(--worthy-text-muted); font-size:0.92rem;">
+            <div>
+                <strong>worthy.</strong> — Know if it's worth it.
+            </div>
+            <div>
+                &copy; 2026 Worthy Decision Support Platform. All rights reserved.
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Worthy Rebuilt Frontend JavaScript -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

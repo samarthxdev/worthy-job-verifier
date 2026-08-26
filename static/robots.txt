@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Allow: /how-it-works
+Allow: /job-scam-checker
+Allow: /job-verification
+Allow: /salary-check
+Allow: /about
+Allow: /privacy
+Allow: /terms
+
+Disallow: /ingest_universal_job
+Disallow: /upload_resume
+Disallow: /evaluate_should_i_apply
+Disallow: /parse_job_description
+Disallow: /predict_salary
+Disallow: /detect_fake
+Disallow: /record_outcome
+Disallow: /record_feedback
+Disallow: /scratch/
+Disallow: /data/
+
+Sitemap: http://127.0.0.1:5000/sitemap.xml
