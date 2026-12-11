@@ -57,12 +57,20 @@ class ApplicationDecisionEngine:
 
         # 2. Determine Overall Application Score with Guardrails
         # Four Key Dimensions: Trust, Salary Score, Candidate Fit, Experience Fit
-        raw_weighted_score = int(round(
-            (trust_score * 0.30) +
-            (salary_score * 0.20) +
-            (cand_match_score * 0.30) +
-            (exp_fit_score * 0.20)
-        ))
+        resume_missing = bool(
+            resume_extraction_status and
+            resume_extraction_status.get('skills') == 'MISSING' and
+            resume_extraction_status.get('experience') == 'MISSING'
+        )
+        if resume_missing:
+            raw_weighted_score = int(round((trust_score * 0.60) + (salary_score * 0.40)))
+        else:
+            raw_weighted_score = int(round(
+                (trust_score * 0.30) +
+                (salary_score * 0.20) +
+                (cand_match_score * 0.30) +
+                (exp_fit_score * 0.20)
+            ))
 
         # 3. Apply Safety & Opportunity Guardrails
         verdict, final_app_score, guardrail_triggered, guardrail_reason = self._apply_guardrails(
@@ -70,7 +78,7 @@ class ApplicationDecisionEngine:
             job_safety_score=job_safety_score,
             risk_level=risk_level,
             is_fake=is_fake,
-            cand_match_score=cand_match_score,
+            cand_match_score=75 if resume_missing else cand_match_score,
             salary_info=salary_info
         )
 

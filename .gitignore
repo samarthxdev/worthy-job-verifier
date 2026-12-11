@@ -50,6 +50,9 @@ resume.txt
 .env.local
 *.key
 *.pem
+data/*.db
+data/*.db-wal
+data/*.db-shm
 
 # IDE / OS Files
 .vscode/

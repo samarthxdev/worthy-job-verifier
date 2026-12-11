@@ -17,18 +17,12 @@ import numpy as np
 from PIL import Image
 
 from .candidate_schema import CandidateProfile, ResumeAnalysisReport, normalize_skill, SKILL_TAXONOMY_MAP
-
-try:
-    from rapidocr_onnxruntime import RapidOCR
-    RAPIDOCR_AVAILABLE = True
-    ocr_engine = RapidOCR()
-except Exception:
-    RAPIDOCR_AVAILABLE = False
-    ocr_engine = None
+from .ocr_engine import get_ocr_engine
 
 ALLOWED_EXTENSIONS = {'pdf', 'docx', 'txt'}
 MAX_FILE_SIZE_BYTES = 5 * 1024 * 1024  # 5 MB Limit
 TEXT_EXTRACTION_THRESHOLD = 30  # Minimum character count to consider text extraction valid
+MAX_OCR_PDF_PAGES = 15
 
 class ResumeParserEngine:
     """Parses raw resume files/text into a CandidateProfile with extraction tracking."""
@@ -98,20 +92,21 @@ class ResumeParserEngine:
 
     def _run_ocr_on_pdf(self, pdf_path: str) -> str:
         """Converts PDF pages to high-DPI images and runs RapidOCR fallback."""
-        if not RAPIDOCR_AVAILABLE or ocr_engine is None:
+        engine = get_ocr_engine()
+        if engine is None:
             raise ValueError("OCR engine is not available on server to parse image-based PDF.")
 
         ocr_full_text = ""
         try:
             doc = pymupdf.open(pdf_path)
-            for page in doc:
+            for page in doc[:MAX_OCR_PDF_PAGES]:
                 # Render page at 200 DPI for optimal OCR accuracy
                 pix = page.get_pixmap(dpi=200)
                 img = Image.frombytes("RGB", [pix.width, pix.height], pix.samples)
                 img_np = np.array(img)
 
                 # Run RapidOCR engine
-                result, _ = ocr_engine(img_np)
+                result, _ = engine(img_np)
                 if result:
                     for line in result:
                         if len(line) >= 2 and line[1]:
@@ -186,7 +181,8 @@ class ResumeParserEngine:
             candidate_profile=profile.to_dict(),
             extraction_status=extraction_status,
             sections_detected=sections,
-            summary_stats=summary_stats
+            summary_stats=summary_stats,
+            raw_text=text
         )
 
     def _detect_sections(self, text_lower: str) -> List[str]:

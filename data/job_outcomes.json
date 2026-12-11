@@ -13146,5 +13146,2583 @@
       "comments": null,
       "reported_at": null
     }
+  },
+  "PASSPORT-1796655806": {
+    "passport_id": "PASSPORT-1796655806",
+    "created_at": "2026-12-07 20:33:26",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "Google",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 75,
+      "risk_level": "LOW RISK",
+      "safety_score": 89,
+      "candidate_match_score": 76,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.5 LPA - Rs. 3.8 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655809": {
+    "passport_id": "PASSPORT-1796655809",
+    "created_at": "2026-12-07 20:33:35",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 77,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 76,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655815": {
+    "passport_id": "PASSPORT-1796655815",
+    "created_at": "2026-12-07 20:33:38",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 26,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 26,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "EXPLORE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655818": {
+    "passport_id": "PASSPORT-1796655818",
+    "created_at": "2026-12-07 20:33:41",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe1 APPLY WITH CAUTION",
+      "application_score": 72,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 60,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "EXPLORE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655821": {
+    "passport_id": "PASSPORT-1796655821",
+    "created_at": "2026-12-07 20:33:45",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 26,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 26,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "EXPLORE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655825": {
+    "passport_id": "PASSPORT-1796655825",
+    "created_at": "2026-12-07 20:33:45",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "UnknownCompany123",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe1 APPLY WITH CAUTION",
+      "application_score": 70,
+      "risk_level": "LOW RISK",
+      "safety_score": 89,
+      "candidate_match_score": 68,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.5 LPA - Rs. 3.8 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655826": {
+    "passport_id": "PASSPORT-1796655826",
+    "created_at": "2026-12-07 20:33:51",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "Google",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe1 APPLY WITH CAUTION",
+      "application_score": 74,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 68,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655832": {
+    "passport_id": "PASSPORT-1796655832",
+    "created_at": "2026-12-07 20:33:52",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "ScamCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 6,
+      "risk_level": "HIGH RISK",
+      "safety_score": 6,
+      "candidate_match_score": 68,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 5.0 LPA - Rs. 7.5 LPA",
+      "quadrant": "CHECK_FIRST"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655836": {
+    "passport_id": "PASSPORT-1796655836",
+    "created_at": "2026-12-07 20:33:56",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 0,
+      "risk_level": "HIGH RISK",
+      "safety_score": 0,
+      "candidate_match_score": 100,
+      "advertised_salary": "Rs. 35.0 LPA",
+      "expected_salary_range": "Rs. 9.4 LPA - Rs. 14.1 LPA",
+      "quadrant": "CHECK_FIRST"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655838": {
+    "passport_id": "PASSPORT-1796655838",
+    "created_at": "2026-12-07 20:33:59",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "High School",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe1 APPLY WITH CAUTION",
+      "application_score": 65,
+      "risk_level": "LOW RISK",
+      "safety_score": 89,
+      "candidate_match_score": 100,
+      "advertised_salary": "Rs. 35.0 LPA",
+      "expected_salary_range": "Rs. 0.8 LPA - Rs. 1.2 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655839": {
+    "passport_id": "PASSPORT-1796655839",
+    "created_at": "2026-12-07 20:34:03",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 96,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 100,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 9.3 LPA - Rs. 14.0 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655843": {
+    "passport_id": "PASSPORT-1796655843",
+    "created_at": "2026-12-07 20:34:05",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 26,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 26,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "FIT_UNAVAILABLE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655846": {
+    "passport_id": "PASSPORT-1796655846",
+    "created_at": "2026-12-07 20:34:09",
+    "job_identity": {
+      "job_title": "Developer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 94,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 92,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655849": {
+    "passport_id": "PASSPORT-1796655849",
+    "created_at": "2026-12-07 20:34:14",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 96,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 100,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655854": {
+    "passport_id": "PASSPORT-1796655854",
+    "created_at": "2026-12-07 20:34:14",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 96,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 100,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655857": {
+    "passport_id": "PASSPORT-1796655857",
+    "created_at": "2026-12-07 20:34:19",
+    "job_identity": {
+      "job_title": "Safe Job",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 96,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 100,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655859": {
+    "passport_id": "PASSPORT-1796655859",
+    "created_at": "2026-12-07 20:34:20",
+    "job_identity": {
+      "job_title": "Risky Job",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 30,
+      "risk_level": "HIGH RISK",
+      "safety_score": 48,
+      "candidate_match_score": 100,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.5 LPA - Rs. 3.8 LPA",
+      "quadrant": "CHECK_FIRST"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655860": {
+    "passport_id": "PASSPORT-1796655860",
+    "created_at": "2026-12-07 20:34:24",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 98,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 100,
+      "advertised_salary": "Rs. 12.0 LPA",
+      "expected_salary_range": "Rs. 9.3 LPA - Rs. 14.0 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655865": {
+    "passport_id": "PASSPORT-1796655865",
+    "created_at": "2026-12-07 20:34:28",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 26,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 26,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 9.3 LPA - Rs. 14.0 LPA",
+      "quadrant": "EXPLORE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655868": {
+    "passport_id": "PASSPORT-1796655868",
+    "created_at": "2026-12-07 20:34:28",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 10,
+      "risk_level": "HIGH RISK",
+      "safety_score": 10,
+      "candidate_match_score": 100,
+      "advertised_salary": "Rs. 35.0 LPA",
+      "expected_salary_range": "Rs. 11.9 LPA - Rs. 17.8 LPA",
+      "quadrant": "CHECK_FIRST"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655871": {
+    "passport_id": "PASSPORT-1796655871",
+    "created_at": "2026-12-07 20:34:33",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 30,
+      "risk_level": "HIGH RISK",
+      "safety_score": 34,
+      "candidate_match_score": 97,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.8 LPA - Rs. 4.2 LPA",
+      "quadrant": "CHECK_FIRST"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655873": {
+    "passport_id": "PASSPORT-1796655873",
+    "created_at": "2026-12-07 20:34:35",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 26,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 26,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "EXPLORE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655875": {
+    "passport_id": "PASSPORT-1796655875",
+    "created_at": "2026-12-07 20:34:40",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 95,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 97,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655880": {
+    "passport_id": "PASSPORT-1796655880",
+    "created_at": "2026-12-07 20:34:40",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 0,
+      "risk_level": "HIGH RISK",
+      "safety_score": 0,
+      "candidate_match_score": 51,
+      "advertised_salary": "Rs. 35.0 LPA",
+      "expected_salary_range": "Rs. 9.4 LPA - Rs. 14.1 LPA",
+      "quadrant": "AVOID"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655882": {
+    "passport_id": "PASSPORT-1796655882",
+    "created_at": "2026-12-07 20:34:44",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 95,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 97,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655884": {
+    "passport_id": "PASSPORT-1796655884",
+    "created_at": "2026-12-07 20:34:46",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 30,
+      "risk_level": "HIGH RISK",
+      "safety_score": 34,
+      "candidate_match_score": 97,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.8 LPA - Rs. 4.2 LPA",
+      "quadrant": "CHECK_FIRST"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655886": {
+    "passport_id": "PASSPORT-1796655886",
+    "created_at": "2026-12-07 20:34:49",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 95,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 97,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655889": {
+    "passport_id": "PASSPORT-1796655889",
+    "created_at": "2026-12-07 20:34:54",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 93,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 90,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655894": {
+    "passport_id": "PASSPORT-1796655894",
+    "created_at": "2026-12-07 20:34:57",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 84,
+      "risk_level": "LOW RISK",
+      "safety_score": 72,
+      "candidate_match_score": 90,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.5 LPA - Rs. 5.3 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655897": {
+    "passport_id": "PASSPORT-1796655897",
+    "created_at": "2026-12-07 20:35:01",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 30,
+      "risk_level": "HIGH RISK",
+      "safety_score": 34,
+      "candidate_match_score": 97,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.8 LPA - Rs. 4.2 LPA",
+      "quadrant": "CHECK_FIRST"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655901": {
+    "passport_id": "PASSPORT-1796655901",
+    "created_at": "2026-12-07 20:35:02",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 95,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 97,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655903": {
+    "passport_id": "PASSPORT-1796655903",
+    "created_at": "2026-12-07 20:35:04",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 26,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 26,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "EXPLORE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655904": {
+    "passport_id": "PASSPORT-1796655904",
+    "created_at": "2026-12-07 20:35:08",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 30,
+      "risk_level": "HIGH RISK",
+      "safety_score": 43,
+      "candidate_match_score": 90,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.0 LPA - Rs. 4.5 LPA",
+      "quadrant": "CHECK_FIRST"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655908": {
+    "passport_id": "PASSPORT-1796655908",
+    "created_at": "2026-12-07 20:35:11",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 95,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 97,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655911": {
+    "passport_id": "PASSPORT-1796655911",
+    "created_at": "2026-12-07 20:35:11",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 95,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 97,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655912": {
+    "passport_id": "PASSPORT-1796655912",
+    "created_at": "2026-12-07 20:35:15",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 24,
+      "risk_level": "HIGH RISK",
+      "safety_score": 24,
+      "candidate_match_score": 80,
+      "advertised_salary": "Rs. 35.0 LPA",
+      "expected_salary_range": "Rs. 2.8 LPA - Rs. 4.2 LPA",
+      "quadrant": "CHECK_FIRST"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655915": {
+    "passport_id": "PASSPORT-1796655915",
+    "created_at": "2026-12-07 20:35:17",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 93,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 90,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655917": {
+    "passport_id": "PASSPORT-1796655917",
+    "created_at": "2026-12-07 20:35:19",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe1 APPLY WITH CAUTION",
+      "application_score": 74,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 68,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "FIT_UNAVAILABLE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655920": {
+    "passport_id": "PASSPORT-1796655920",
+    "created_at": "2026-12-07 20:35:20",
+    "job_identity": {
+      "job_title": "Senior Staff Lead Principal Cloud AI Architect Engineer Manager Specialist Consultant",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 0,
+      "risk_level": "HIGH RISK",
+      "safety_score": 0,
+      "candidate_match_score": 90,
+      "advertised_salary": "Rs. 50.0 LPA",
+      "expected_salary_range": "Rs. 5.9 LPA - Rs. 8.8 LPA",
+      "quadrant": "CHECK_FIRST"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655924": {
+    "passport_id": "PASSPORT-1796655924",
+    "created_at": "2026-12-07 20:35:26",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 95,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 97,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655926": {
+    "passport_id": "PASSPORT-1796655926",
+    "created_at": "2026-12-07 20:35:27",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 30,
+      "risk_level": "HIGH RISK",
+      "safety_score": 43,
+      "candidate_match_score": 90,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.0 LPA - Rs. 4.5 LPA",
+      "quadrant": "CHECK_FIRST"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655928": {
+    "passport_id": "PASSPORT-1796655928",
+    "created_at": "2026-12-07 20:35:29",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 93,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 90,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655929": {
+    "passport_id": "PASSPORT-1796655929",
+    "created_at": "2026-12-07 20:35:34",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 95,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 97,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655935": {
+    "passport_id": "PASSPORT-1796655935",
+    "created_at": "2026-12-07 20:35:37",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 30,
+      "risk_level": "HIGH RISK",
+      "safety_score": 34,
+      "candidate_match_score": 97,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.8 LPA - Rs. 4.2 LPA",
+      "quadrant": "CHECK_FIRST"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655937": {
+    "passport_id": "PASSPORT-1796655937",
+    "created_at": "2026-12-07 20:35:42",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 26,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 26,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "EXPLORE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655942": {
+    "passport_id": "PASSPORT-1796655942",
+    "created_at": "2026-12-07 20:35:44",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 30,
+      "risk_level": "HIGH RISK",
+      "safety_score": 43,
+      "candidate_match_score": 90,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.0 LPA - Rs. 4.5 LPA",
+      "quadrant": "CHECK_FIRST"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655944": {
+    "passport_id": "PASSPORT-1796655944",
+    "created_at": "2026-12-07 20:35:46",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 26,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 26,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "EXPLORE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655946": {
+    "passport_id": "PASSPORT-1796655946",
+    "created_at": "2026-12-07 20:35:50",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 26,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 26,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "EXPLORE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655950": {
+    "passport_id": "PASSPORT-1796655950",
+    "created_at": "2026-12-07 20:35:51",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 84,
+      "risk_level": "LOW RISK",
+      "safety_score": 74,
+      "candidate_match_score": 90,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.8 LPA - Rs. 4.2 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655951": {
+    "passport_id": "PASSPORT-1796655951",
+    "created_at": "2026-12-07 20:35:51",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 15,
+      "risk_level": "HIGH RISK",
+      "safety_score": 15,
+      "candidate_match_score": 26,
+      "advertised_salary": "Rs. 50.0 LPA",
+      "expected_salary_range": "Rs. 3.9 LPA - Rs. 5.9 LPA",
+      "quadrant": "AVOID"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796655952": {
+    "passport_id": "PASSPORT-1796655952",
+    "created_at": "2026-12-07 20:35:54",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 95,
+      "risk_level": "LOW RISK",
+      "safety_score": 90,
+      "candidate_match_score": 97,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.1 LPA - Rs. 4.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796656016": {
+    "passport_id": "PASSPORT-1796656016",
+    "created_at": "2026-12-07 20:36:56",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "Google",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe1 APPLY WITH CAUTION",
+      "application_score": 70,
+      "risk_level": "LOW RISK",
+      "safety_score": 89,
+      "candidate_match_score": 68,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.5 LPA - Rs. 3.8 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796656028": {
+    "passport_id": "PASSPORT-1796656028",
+    "created_at": "2026-12-07 20:37:09",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 98,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 100,
+      "advertised_salary": "Rs. 12.0 LPA",
+      "expected_salary_range": "Rs. 9.3 LPA - Rs. 14.0 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796656029": {
+    "passport_id": "PASSPORT-1796656029",
+    "created_at": "2026-12-07 20:37:09",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 0,
+      "risk_level": "HIGH RISK",
+      "safety_score": 0,
+      "candidate_match_score": 100,
+      "advertised_salary": "Rs. 35.0 LPA",
+      "expected_salary_range": "Rs. 9.4 LPA - Rs. 14.1 LPA",
+      "quadrant": "CHECK_FIRST"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796656031": {
+    "passport_id": "PASSPORT-1796656031",
+    "created_at": "2026-12-07 20:37:13",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 90,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 80,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796656034": {
+    "passport_id": "PASSPORT-1796656034",
+    "created_at": "2026-12-07 20:37:15",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 94,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 92,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796656035": {
+    "passport_id": "PASSPORT-1796656035",
+    "created_at": "2026-12-07 20:37:17",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe1 APPLY WITH CAUTION",
+      "application_score": 74,
+      "risk_level": "LOW RISK",
+      "safety_score": 91,
+      "candidate_match_score": 68,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 7.8 LPA - Rs. 11.7 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796656037": {
+    "passport_id": "PASSPORT-1796656037",
+    "created_at": "2026-12-07 20:37:19",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Master's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 93,
+      "risk_level": "LOW RISK",
+      "safety_score": 98,
+      "candidate_match_score": 90,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.8 LPA - Rs. 4.2 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796656039": {
+    "passport_id": "PASSPORT-1796656039",
+    "created_at": "2026-12-07 20:37:20",
+    "job_identity": {
+      "job_title": "Legitimate Senior Role",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 96,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 100,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796656040": {
+    "passport_id": "PASSPORT-1796656040",
+    "created_at": "2026-12-07 20:37:20",
+    "job_identity": {
+      "job_title": "Scam Fee Role",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 12,
+      "risk_level": "HIGH RISK",
+      "safety_score": 12,
+      "candidate_match_score": 100,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 3.2 LPA - Rs. 4.8 LPA",
+      "quadrant": "CHECK_FIRST"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "TEST-PHASE-A-PASSPORT": {
+    "passport_id": "TEST-PHASE-A-PASSPORT",
+    "created_at": "2026-12-07 20:46:43",
+    "job_identity": {
+      "job_title": "Engineer",
+      "company_name": "Acme"
+    },
+    "prediction_snapshot": {
+      "verdict": "APPLY",
+      "application_score": 85,
+      "risk_level": "LOW RISK",
+      "safety_score": 92,
+      "candidate_match_score": 88,
+      "advertised_salary": "Rs. 12.0 LPA",
+      "expected_salary_range": null,
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "APPLIED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": [
+        {
+          "stage": "APPLICATION",
+          "status": "APPLIED",
+          "timestamp": "2026-12-07 20:46:43",
+          "notes": "Submitted online"
+        },
+        {
+          "stage": "APPLICATION",
+          "status": "APPLIED",
+          "timestamp": "2026-12-07 20:47:17",
+          "notes": "Submitted online"
+        },
+        {
+          "stage": "APPLICATION",
+          "status": "APPLIED",
+          "timestamp": "2026-12-07 20:48:34",
+          "notes": "Submitted online"
+        },
+        {
+          "stage": "APPLICATION",
+          "status": "APPLIED",
+          "timestamp": "2026-12-07 21:00:41",
+          "notes": "Submitted online"
+        },
+        {
+          "stage": "APPLICATION",
+          "status": "APPLIED",
+          "timestamp": "2026-12-07 21:14:23",
+          "notes": "Submitted online"
+        }
+      ]
+    },
+    "analysis_feedback": {
+      "useful": true,
+      "inaccurate_areas": [],
+      "comments": "Accurate check",
+      "reported_at": "2026-12-07 21:14:24"
+    }
+  },
+  "PASSPORT-1796657093": {
+    "passport_id": "PASSPORT-1796657093",
+    "created_at": "2026-12-07 20:54:55",
+    "job_identity": {
+      "job_title": "8:54",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Contract",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 26,
+      "risk_level": "MEDIUM RISK",
+      "safety_score": 67,
+      "candidate_match_score": 26,
+      "advertised_salary": "Rs. 5.0 LPA",
+      "expected_salary_range": "Rs. 11.3 LPA - Rs. 17.0 LPA",
+      "quadrant": "FIT_UNAVAILABLE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796657361": {
+    "passport_id": "PASSPORT-1796657361",
+    "created_at": "2026-12-07 20:59:23",
+    "job_identity": {
+      "job_title": "8:54",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Contract",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 26,
+      "risk_level": "MEDIUM RISK",
+      "safety_score": 67,
+      "candidate_match_score": 26,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 11.3 LPA - Rs. 17.0 LPA",
+      "quadrant": "FIT_UNAVAILABLE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796657661": {
+    "passport_id": "PASSPORT-1796657661",
+    "created_at": "2026-12-07 21:04:21",
+    "job_identity": {
+      "job_title": "8:54",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Contract",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 26,
+      "risk_level": "MEDIUM RISK",
+      "safety_score": 67,
+      "candidate_match_score": 26,
+      "advertised_salary": "Rs. 5.0 LPA",
+      "expected_salary_range": "Rs. 11.3 LPA - Rs. 17.0 LPA",
+      "quadrant": "FIT_UNAVAILABLE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796657815": {
+    "passport_id": "PASSPORT-1796657815",
+    "created_at": "2026-12-07 21:06:55",
+    "job_identity": {
+      "job_title": "8:54",
+      "company_name": "TechCorp",
+      "location": "Remote / Not provided",
+      "employment_type": "Contract",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe1 APPLY WITH CAUTION",
+      "application_score": 74,
+      "risk_level": "MEDIUM RISK",
+      "safety_score": 67,
+      "candidate_match_score": 88,
+      "advertised_salary": "Rs. 5.0 LPA",
+      "expected_salary_range": "Rs. 11.3 LPA - Rs. 17.0 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796657888": {
+    "passport_id": "PASSPORT-1796657888",
+    "created_at": "2026-12-07 21:08:10",
+    "job_identity": {
+      "job_title": "SeniorJavaFull Stack Developer",
+      "company_name": "Not specified",
+      "location": "Remote / Not provided",
+      "employment_type": "Contract",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udd34 DO NOT APPLY",
+      "application_score": 26,
+      "risk_level": "MEDIUM RISK",
+      "safety_score": 67,
+      "candidate_match_score": 26,
+      "advertised_salary": "Rs. 5.0 LPA",
+      "expected_salary_range": "Rs. 11.3 LPA - Rs. 17.0 LPA",
+      "quadrant": "FIT_UNAVAILABLE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796658096": {
+    "passport_id": "PASSPORT-1796658096",
+    "created_at": "2026-12-07 21:11:38",
+    "job_identity": {
+      "job_title": "SeniorJavaFull Stack Developer",
+      "company_name": "Not specified",
+      "location": "Remote / Not provided",
+      "employment_type": "Contract",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe1 APPLY WITH CAUTION",
+      "application_score": 74,
+      "risk_level": "MEDIUM RISK",
+      "safety_score": 67,
+      "candidate_match_score": 26,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 11.3 LPA - Rs. 17.0 LPA",
+      "quadrant": "FIT_UNAVAILABLE"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796658258": {
+    "passport_id": "PASSPORT-1796658258",
+    "created_at": "2026-12-07 21:14:20",
+    "job_identity": {
+      "job_title": "Software Engineer",
+      "company_name": "Acme",
+      "location": "Remote / Not provided",
+      "employment_type": "Full-Time",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Entry Level",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe2 WORTH APPLYING",
+      "application_score": 95,
+      "risk_level": "LOW RISK",
+      "safety_score": 93,
+      "candidate_match_score": 97,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 2.4 LPA - Rs. 3.6 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
+  },
+  "PASSPORT-1796658315": {
+    "passport_id": "PASSPORT-1796658315",
+    "created_at": "2026-12-07 21:15:17",
+    "job_identity": {
+      "job_title": "Senior Java Full Stack Developer",
+      "company_name": "Not specified",
+      "location": "Remote / Not provided",
+      "employment_type": "Contract",
+      "work_setup": "Onsite / In-Office",
+      "experience_required": "Senior",
+      "education_required": "Bachelor's",
+      "industry": "Information Technology"
+    },
+    "prediction_snapshot": {
+      "verdict": "\ud83d\udfe1 APPLY WITH CAUTION",
+      "application_score": 74,
+      "risk_level": "MEDIUM RISK",
+      "safety_score": 67,
+      "candidate_match_score": 80,
+      "advertised_salary": null,
+      "expected_salary_range": "Rs. 11.3 LPA - Rs. 17.0 LPA",
+      "quadrant": "APPLY"
+    },
+    "outcome": {
+      "application_status": "NOT_REPORTED",
+      "recruitment_status": "NOT_REPORTED",
+      "safety_reported": "NOT_REPORTED",
+      "confidence": "UNSPECIFIED",
+      "timeline": []
+    },
+    "analysis_feedback": {
+      "useful": null,
+      "inaccurate_areas": [],
+      "comments": null,
+      "reported_at": null
+    }
   }
 }

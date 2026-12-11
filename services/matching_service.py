@@ -35,7 +35,8 @@ class JobMatchingService:
         self, candidate_data: Dict[str, Any],
         job_report: JobAnalysisReport,
         job_fields_status: Optional[Dict[str, str]] = None,
-        resume_extraction_status: Optional[Dict[str, str]] = None
+        resume_extraction_status: Optional[Dict[str, str]] = None,
+        user_id: Optional[int] = None
     ) -> Dict[str, Any]:
         # 1. Reconstruct Candidate Profile Dataclass if dict provided
         if isinstance(candidate_data, dict):
@@ -134,7 +135,8 @@ class JobMatchingService:
             explanation_data=explanation_data,
             action_data=action_data,
             job_fields_status=job_fields_status,
-            resume_extraction_status=resume_extraction_status
+            resume_extraction_status=resume_extraction_status,
+            user_id=user_id
         )
 
         match_result_meta["application_decision"] = decision

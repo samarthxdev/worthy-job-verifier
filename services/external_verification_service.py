@@ -22,7 +22,7 @@ import urllib.parse
 import ssl
 import time
 from typing import Dict, List, Any, Optional, Tuple
-from .job_schema import FREE_EMAILS
+from .job_schema import FREE_EMAILS, KNOWN_SUSPICIOUS_DOMAINS, classify_email_domain
 
 PRIVATE_NETWORKS = [
     ipaddress.ip_network('127.0.0.0/8'),
@@ -53,7 +53,7 @@ class ExternalVerificationService:
         url = raw_url.strip()
 
         # Check explicit scheme before prepending
-        if re.match(r'^[a-zA-Z[a-zA-Z0-9+\-.]*://', url):
+        if re.match(r'^[a-zA-Z][a-zA-Z0-9+\-.]*://', url):
             scheme = url.split('://')[0].lower()
             if scheme not in ['http', 'https']:
                 return False, f"Forbidden URL scheme '{scheme}'. Only http and https allowed."
@@ -93,6 +93,25 @@ class ExternalVerificationService:
 
         return True, url
 
+    def open_safe_url(self, req: urllib.request.Request, timeout: float = 2.5, context: Optional[ssl.SSLContext] = None):
+        """Opens an HTTP/HTTPS URL while validating every redirect target against SSRF."""
+        verifier = self
+
+        class SafeRedirectHandler(urllib.request.HTTPRedirectHandler):
+            def redirect_request(self, req_obj, fp, code, msg, headers, newurl):
+                abs_url = urllib.parse.urljoin(req_obj.full_url, newurl)
+                safe, reason = verifier.is_safe_url(abs_url)
+                if not safe:
+                    raise urllib.error.URLError(f"Redirect blocked: {reason}")
+                return super().redirect_request(req_obj, fp, code, msg, headers, newurl)
+
+        ssl_ctx = context or ssl.create_default_context()
+        opener = urllib.request.build_opener(
+            SafeRedirectHandler(),
+            urllib.request.HTTPSHandler(context=ssl_ctx)
+        )
+        return opener.open(req, timeout=timeout)
+
     def probe_http_target(self, url: str, timeout: float = 2.5) -> Dict[str, Any]:
         """
         Performs bounded HTTP GET probe with strict timeout and payload limit.
@@ -119,12 +138,10 @@ class ExternalVerificationService:
         )
 
         ctx = ssl.create_default_context()
-        ctx.check_hostname = False
-        ctx.verify_mode = ssl.CERT_NONE
 
         start_time = time.time()
         try:
-            with urllib.request.urlopen(req, timeout=timeout, context=ctx) as response:
+            with self.open_safe_url(req, timeout=timeout, context=ctx) as response:
                 status_code = response.getcode()
                 raw_bytes = response.read(102400)  # Read max 100KB
                 content_text = raw_bytes.decode('utf-8', errors='ignore')
@@ -190,11 +207,22 @@ class ExternalVerificationService:
         contradictions: List[Dict[str, Any]] = []
 
         # 1. Email Domain Consistency Check
-        if email_domain in FREE_EMAILS:
+        dom_cat = classify_email_domain(email_domain)
+        if dom_cat == "KNOWN_SUSPICIOUS":
+            email_status = "CONTRADICTED"
+            email_obs = f"Contact email domain ({email_domain}) is a known fraudulent / recruitment scam domain."
+            email_claim = "Recruiter uses an official corporate email domain."
+            recruiter_type = "SUSPICIOUS / UNVERIFIED ENTITY"
+        elif dom_cat in ["FREE_PROVIDER", "MISSING"]:
             email_status = "PARTIALLY_VERIFIED"
             email_obs = f"Contact email domain ({email_domain}) uses a free public email provider."
             email_claim = "Recruiter uses an official corporate email domain."
             recruiter_type = "RECRUITER / RECRUITMENT AGENCY"
+        elif dom_cat == "UNKNOWN_UNVERIFIED":
+            email_status = "NOT_VERIFIED"
+            email_obs = f"Contact email domain ({email_domain}) is an unverified domain not confirmed as an official corporate domain."
+            email_claim = "Recruiter email domain corresponds to company."
+            recruiter_type = "UNVERIFIED THIRD-PARTY"
         else:
             email_claim = "Recruiter email domain corresponds to company."
             # Check domain name similarity
@@ -221,7 +249,7 @@ class ExternalVerificationService:
 
         # 2. Company Website Probe
         website_url = None
-        if not email_domain in FREE_EMAILS:
+        if dom_cat == "VERIFIED_CORPORATE":
             website_url = f"https://{email_domain}"
 
         web_status = "NOT_VERIFIED"

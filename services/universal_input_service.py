@@ -19,6 +19,7 @@ Outputs:
 
 import os
 import re
+import logging
 import urllib.parse
 import urllib.request
 import ssl
@@ -29,22 +30,18 @@ import pypdf
 import docx
 import pymupdf
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageOps
 
 from .job_schema import NormalizedJob
 from .extractor import JobDescriptionParser
 from .external_verification_service import ExternalVerificationService
+from .ocr_engine import get_ocr_engine
 
-try:
-    from rapidocr_onnxruntime import RapidOCR
-    RAPIDOCR_AVAILABLE = True
-    ocr_engine = RapidOCR()
-except Exception:
-    RAPIDOCR_AVAILABLE = False
-    ocr_engine = None
+logger = logging.getLogger(__name__)
 
 ALLOWED_FILE_EXTENSIONS = {'pdf', 'docx', 'txt', 'png', 'jpg', 'jpeg', 'webp'}
 MAX_FILE_SIZE_BYTES = 10 * 1024 * 1024  # 10 MB limit
+MAX_OCR_PDF_PAGES = 15
 
 class UniversalInputRouter:
     """Universal Job Input Router for Text, URL, PDF, DOCX, TXT, and Images."""
@@ -84,42 +81,62 @@ class UniversalInputRouter:
         req = urllib.request.Request(
             safe_url,
             headers={
-                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) JobGuard/2.0 JobExtractor',
-                'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+                'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+                'Accept-Language': 'en-US,en;q=0.9',
             }
         )
 
         ctx = ssl.create_default_context()
-        ctx.check_hostname = False
-        ctx.verify_mode = ssl.CERT_NONE
 
         try:
-            with urllib.request.urlopen(req, timeout=timeout, context=ctx) as response:
-                raw_bytes = response.read(150000)  # 150KB limit
+            with self.verifier.open_safe_url(req, timeout=timeout, context=ctx) as response:
+                raw_bytes = response.read(220000)  # 220KB limit
                 html_text = raw_bytes.decode('utf-8', errors='ignore')
 
-                # Attempt JSON-LD JobPosting extraction
-                json_ld_match = re.search(r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', html_text, re.DOTALL | re.IGNORECASE)
-                if json_ld_match:
+                # Attempt JSON-LD JobPosting extraction (supports dict, list, and @graph)
+                for ld_match in re.finditer(r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', html_text, re.DOTALL | re.IGNORECASE):
                     try:
                         import json
-                        ld_data = json.loads(json_ld_match.group(1))
-                        if isinstance(ld_data, dict) and ld_data.get('@type') == 'JobPosting':
-                            title = ld_data.get('title', '')
-                            desc = ld_data.get('description', '')
-                            comp = ld_data.get('hiringOrganization', {}).get('name', '')
-                            combined = f"Job Title: {title}\nCompany: {comp}\n\nDescription:\n{desc}"
-                            # Strip HTML tags
-                            clean_text = re.sub(r'<[^>]+>', ' ', combined)
-                            return clean_text, "URL_JSON_LD", {"url": safe_url, "company": comp, "title": title}
+                        ld_raw = json.loads(ld_match.group(1))
+                        candidates = ld_raw if isinstance(ld_raw, list) else (ld_raw.get('@graph', [ld_raw]) if isinstance(ld_raw, dict) else [])
+                        for item in candidates:
+                            if isinstance(item, dict) and item.get('@type') == 'JobPosting':
+                                title = item.get('title', '')
+                                desc = item.get('description', '')
+                                org = item.get('hiringOrganization', {})
+                                comp = org.get('name', '') if isinstance(org, dict) else str(org or '')
+                                combined = f"Job Title: {title}\nCompany: {comp}\n\nDescription:\n{desc}"
+                                clean_text = re.sub(r'<[^>]+>', ' ', combined)
+                                clean_text = re.sub(r'\s+', ' ', clean_text).strip()
+                                if len(clean_text) >= 40:
+                                    return clean_text[:10000], "URL_JSON_LD", {"url": safe_url, "company": comp, "title": title}
                     except Exception:
                         pass
+
+                # Extract OpenGraph / meta fallbacks for JS-rendered sites
+                og_title = re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)["\']', html_text, re.IGNORECASE)
+                og_desc = re.search(r'<meta[^>]+(?:property=["\']og:description["\']|name=["\']description["\'])[^>]+content=["\']([^"\']+)["\']', html_text, re.IGNORECASE)
+                meta_parts = []
+                if og_title:
+                    meta_parts.append(og_title.group(1).strip())
+                if og_desc:
+                    meta_parts.append(og_desc.group(1).strip())
 
                 # Fallback: Strip HTML tags to plain text
                 clean_text = re.sub(r'<script[^>]*>.*?</script>', ' ', html_text, flags=re.DOTALL | re.IGNORECASE)
                 clean_text = re.sub(r'<style[^>]*>.*?</style>', ' ', clean_text, flags=re.DOTALL | re.IGNORECASE)
                 clean_text = re.sub(r'<[^>]+>', ' ', clean_text)
                 clean_text = re.sub(r'\s+', ' ', clean_text).strip()
+
+                if len(clean_text) < 120 and meta_parts:
+                    combined_meta = ' — '.join(meta_parts) + (' ' + clean_text if clean_text else '')
+                    return combined_meta[:10000], "URL_META_FALLBACK", {"url": safe_url}
+
+                if len(clean_text) < 80:
+                    return "", "URL_JS_OR_BLOCKED", {
+                        "error": "This site rendered minimal text (likely JS-only or behind login/anti-bot protection). Please paste the job text or upload a screenshot."
+                    }
 
                 return clean_text[:10000], "URL_HTML_SCRAPE", {"url": safe_url}
         except Exception as e:
@@ -166,43 +183,68 @@ class UniversalInputRouter:
                     pass
 
             # OCR Fallback for scanned PDF
-            if len(text.strip()) < 30 and RAPIDOCR_AVAILABLE and ocr_engine:
+            engine = get_ocr_engine() if len(text.strip()) < 30 else None
+            if len(text.strip()) < 30 and engine:
                 try:
                     doc = pymupdf.open(file_path)
                     ocr_text = ""
-                    for page in doc:
+                    for page in doc[:MAX_OCR_PDF_PAGES]:
                         pix = page.get_pixmap(dpi=150)
                         img = Image.frombytes("RGB", [pix.width, pix.height], pix.samples)
                         img_np = np.array(img)
-                        result, _ = ocr_engine(img_np)
+                        result, _ = engine(img_np)
                         if result:
                             page_lines = [line[1] for line in result if line[1]]
                             ocr_text += "\n".join(page_lines) + "\n"
                     if len(ocr_text.strip()) >= 20:
                         text = ocr_text
                         method = "DOCUMENT_OCR"
-                except Exception:
-                    pass
+                except Exception as exc:
+                    logger.warning("PDF OCR fallback failed for %s: %s", filename, exc)
 
         return text, method
 
+    def _run_ocr_on_pil_image(self, engine: Any, img: Image.Image) -> str:
+        """Runs RapidOCR on a PIL image and joins recognized lines."""
+        img_np = np.array(img)
+        result, _ = engine(img_np)
+        if not result:
+            return ""
+        lines = [line[1] for line in result if len(line) >= 2 and line[1]]
+        return "\n".join(lines).strip()
+
     def extract_text_from_image(self, file_path: str) -> Tuple[str, str]:
         """
-        Extracts text from job poster/screenshot using RapidOCR.
+        Extracts text from job poster/screenshot using RapidOCR with preprocessing
+        for EXIF orientation, small screenshots, and dark-mode backgrounds.
         """
-        if not RAPIDOCR_AVAILABLE or not ocr_engine:
+        engine = get_ocr_engine()
+        if not engine:
             return "", "IMAGE_OCR_UNAVAILABLE"
 
         try:
-            img = Image.open(file_path).convert("RGB")
-            img_np = np.array(img)
-            result, _ = ocr_engine(img_np)
-            if result:
-                lines = [line[1] for line in result if line[1]]
-                extracted = "\n".join(lines)
+            with Image.open(file_path) as raw_img:
+                img = ImageOps.exif_transpose(raw_img).convert("RGB")
+
+            # Upscale small screenshots for better OCR recognition
+            if img.width < 900:
+                scale = max(2, int(round(900 / max(img.width, 1))))
+                scale = min(scale, 3)
+                img = img.resize((img.width * scale, img.height * scale), Image.Resampling.LANCZOS)
+
+            extracted = self._run_ocr_on_pil_image(engine, img)
+            if len(extracted) >= 10:
                 return extracted, "IMAGE_OCR_SUCCESS"
-        except Exception:
-            pass
+
+            # Dark-mode screenshot fallback: invert colors and retry
+            inverted = ImageOps.invert(img)
+            extracted_inv = self._run_ocr_on_pil_image(engine, inverted)
+            if len(extracted_inv) > len(extracted):
+                return extracted_inv, "IMAGE_OCR_SUCCESS"
+            if extracted:
+                return extracted, "IMAGE_OCR_SUCCESS"
+        except Exception as exc:
+            logger.warning("Image OCR extraction failed for %s: %s", file_path, exc)
 
         return "", "IMAGE_OCR_FAILED"
 

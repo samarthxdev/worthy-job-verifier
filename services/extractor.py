@@ -216,12 +216,21 @@ class JobDescriptionParser:
         return "Not specified", "MISSING"
 
     def _extract_title_company(self, text: str) -> Tuple[str, str]:
-        lines = [line.strip() for line in text.split('\n') if line.strip()]
-        title = lines[0] if lines else "Software Engineer"
-        company = "TechCorp"
+        title_match = re.search(r'(?:position|job\s*title|role)\s*:\s*([^\n]+)', text, re.IGNORECASE)
+        if title_match:
+            title = title_match.group(1).strip()
+        else:
+            noise_re = re.compile(r'^(?:\d{1,2}:\d{2}|\d+%|\d+|home|my\s*network|notifications|video|jobs|kb/s)$', re.IGNORECASE)
+            lines = [
+                line.strip() for line in text.split('\n')
+                if line.strip() and len(line.strip()) >= 4 and not noise_re.match(line.strip())
+            ]
+            title = lines[0] if lines else "Software Engineer"
+            title = re.sub(r'^(?:urgent\s*hiring\s*:\s*)', '', title, flags=re.IGNORECASE).strip()
 
-        comp_match = re.search(r'(?:company|organization|employer):\s*([^\n,]+)', text, re.IGNORECASE)
+        company = "Not specified"
+        comp_match = re.search(r'(?:company|organization|employer)\s*:\s*([^\n,]+)', text, re.IGNORECASE)
         if comp_match:
             company = comp_match.group(1).strip()
 
-        return title[:50], company[:50]
+        return title[:80], company[:60]

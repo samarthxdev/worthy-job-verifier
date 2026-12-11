@@ -124,3 +124,4 @@ class ResumeAnalysisReport:
     sections_detected: List[str]
     summary_stats: Dict[str, int]
     error: Optional[str] = None
+    raw_text: Optional[str] = None

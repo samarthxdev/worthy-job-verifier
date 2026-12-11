@@ -39,7 +39,8 @@ class JobPassportService:
         action_data: Optional[Dict[str, Any]] = None,
         job_fields_status: Optional[Dict[str, str]] = None,
         resume_extraction_status: Optional[Dict[str, str]] = None,
-        custom_passport_id: Optional[str] = None
+        custom_passport_id: Optional[str] = None,
+        user_id: Optional[int] = None
     ) -> Dict[str, Any]:
 
         job_info = job_report.job_info
@@ -71,9 +72,14 @@ class JobPassportService:
         }
 
         # 3. Phase 8 Historical Salary Intelligence Evaluation
+        predicted_lpa = (
+            round(float(salary_info['raw_salary']) / 100000.0, 1)
+            if salary_info.get('raw_salary') is not None
+            else salary_info.get('predicted_salary_val', 10.2)
+        )
         salary_intel = self.historical_salary.analyze_historical_salary(
             job_info=job_info,
-            model_predicted_lpa=salary_info.get('predicted_salary_val', 10.2),
+            model_predicted_lpa=predicted_lpa,
             model_range_str=salary_info.get('expected_range_lpa', 'Rs. 8.2 - 12.2 LPA'),
             advertised_lpa_str=salary_info.get('advertised_salary_lpa')
         )
@@ -164,7 +170,8 @@ class JobPassportService:
             matrix_data=matrix_data,
             safety_info=safety_info,
             salary_info=salary_info,
-            match_result=match_result
+            match_result=match_result,
+            user_id=user_id
         )
 
         # 13. Retrieve outcome timeline (if already reported)

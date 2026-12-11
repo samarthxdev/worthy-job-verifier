@@ -36,7 +36,7 @@ class HistoricalSalaryService:
 
         # Handle numeric input directly
         if isinstance(val_any, (int, float)):
-            if val_any <= 0 or val_any == 500000.0:  # Default placeholder check
+            if val_any <= 0:
                 return None, None, "Not provided"
             annual = float(val_any)
             lpa = annual / 100000.0

@@ -35,9 +35,9 @@ class FraudDetectionService:
                 "success": False
             }
 
-        feature_vector = job.to_feature_vector()
-        prediction = int(self.model.predict(feature_vector)[0])
-        probs = self.model.predict_proba(feature_vector)[0]
+        feature_df = job.to_feature_dataframe()
+        prediction = int(self.model.predict(feature_df)[0])
+        probs = self.model.predict_proba(feature_df)[0]
         confidence = round(float(probs[prediction] * 100), 2)
         fraud_probability = round(float(probs[1] * 100), 2)
 
