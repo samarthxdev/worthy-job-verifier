@@ -993,7 +993,7 @@ function renderCurrentRoadmap() {
             const statusClass = `rm-node-${status}`;
             const resumeTag = nd.from_resume ? ' • In Resume' : '';
             return `
-                <button type="button" class="rm-node ${optClass} ${statusClass}" onclick="openRoadmapNode('${escapeHtml(nd.id)}')">
+                <button type="button" class="rm-node ${optClass} ${statusClass}" data-click="openRoadmapNode('${escapeHtml(nd.id)}')">
                     <div class="rm-node-title">
                         <span>${escapeHtml(nd.title)}</span>
                         <span>${icon}</span>
@@ -1346,7 +1346,7 @@ function linkifyWorthyTools(htmlStr) {
     let res = htmlStr;
     toolMap.forEach(([label, slug]) => {
         const rx = new RegExp(`(?:<strong>)?(${label})(?:<\\/strong>)?`, 'g');
-        res = res.replace(rx, `<button type="button" class="agent-inline-link" onclick="navigateFromCoach('${slug}')">$1 ↗</button>`);
+        res = res.replace(rx, `<button type="button" class="agent-inline-link" data-click="navigateFromCoach('${slug}')">$1 ↗</button>`);
     });
     return res;
 }
@@ -1540,3 +1540,101 @@ async function handleAgentSend(e) {
         input?.focus();
     }
 }
+
+// ==========================================================================
+// Strict CSP Event Delegator (Zero inline script / eval required)
+// ==========================================================================
+const WORTHY_ACTIONS = {
+    clearAgentChat,
+    closeRoadmapDrawer,
+    continueAsGuestWithGate,
+    exportBuiltResume,
+    handleAgentSend,
+    handleAtsScore,
+    handleAuthSubmit,
+    handleBuildResume,
+    handleDecisionSubmit,
+    handleLogout,
+    handleSaveResumeFile,
+    handleToolCtcBreakdown,
+    handleToolInterviewPrep,
+    handleToolOfferAudit,
+    loadRoadmap,
+    loadUserHistory,
+    navigateFromCoach,
+    openAuthModal,
+    openRoadmapNode,
+    openServiceView,
+    prefillResumeBuilder,
+    scrollToInput,
+    selectResumeTemplate,
+    sendAgentPrompt,
+    setRoadmapLevel,
+    setRoadmapNodeStatus,
+    submitAdaptiveFeedback,
+    switchAtsTab,
+    switchAuthTab,
+    switchInputMode,
+    toggleAccordion,
+    toggleAgentDrawer,
+    updateFileLabel,
+    useBuiltResumeInChecker,
+};
+
+function _parseActionArgs(rawArgs, el, ev) {
+    if (!rawArgs.trim()) return [];
+    return rawArgs.split(',').map((token) => {
+        const t = token.trim();
+        if (t === 'this') return el;
+        if (t === 'event') return ev;
+        if (t === 'true') return true;
+        if (t === 'false') return false;
+        if (t === 'null') return null;
+        if ((t.startsWith("'") && t.endsWith("'")) || (t.startsWith('"') && t.endsWith('"'))) {
+            return t.slice(1, -1);
+        }
+        return t;
+    });
+}
+
+function _runWorthyExpr(expr, el, ev) {
+    if (!expr) return;
+    const trimmed = expr.trim();
+    if (trimmed === 'if(event.target===this) closeRoadmapDrawer()') {
+        if (ev.target === el) closeRoadmapDrawer();
+        return;
+    }
+    const clickTarget = trimmed.match(/^document\.getElementById\(['"]([^'"]+)['"]\)\.click\(\)$/);
+    if (clickTarget) {
+        document.getElementById(clickTarget[1])?.click();
+        return;
+    }
+    const callMatch = trimmed.match(/^([a-zA-Z0-9_]+)\((.*)\)$/);
+    if (!callMatch) return;
+    const fn = WORTHY_ACTIONS[callMatch[1]];
+    if (typeof fn === 'function') {
+        fn(..._parseActionArgs(callMatch[2], el, ev));
+    }
+}
+
+document.addEventListener('click', (ev) => {
+    const el = ev.target.closest('[data-click]');
+    if (!el) return;
+    if (el.tagName === 'A' && (el.getAttribute('href') || '').startsWith('javascript:')) {
+        ev.preventDefault();
+    }
+    _runWorthyExpr(el.getAttribute('data-click'), el, ev);
+});
+
+document.addEventListener('submit', (ev) => {
+    const form = ev.target.closest('[data-submit]');
+    if (!form) return;
+    ev.preventDefault();
+    _runWorthyExpr(form.getAttribute('data-submit'), form, ev);
+});
+
+document.addEventListener('change', (ev) => {
+    const el = ev.target.closest('[data-change]');
+    if (!el) return;
+    _runWorthyExpr(el.getAttribute('data-change'), el, ev);
+});

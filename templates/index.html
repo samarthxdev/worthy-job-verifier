@@ -18,24 +18,24 @@
     <!-- Apple-style Sticky Frosted-Glass Navigation Bar -->
     <div class="apple-nav-bar">
         <header class="main-header">
-            <a href="javascript:void(0)" onclick="openServiceView('home')" class="brand-logo">
+            <a href="javascript:void(0)" data-click="openServiceView('home')" class="brand-logo">
                 worthy<span class="brand-dot">.</span>
                 <span class="brand-tagline">Job Intelligence</span>
             </a>
             <nav class="header-nav">
-                <a href="javascript:void(0)" onclick="openServiceView('home')" class="nav-link">Home</a>
-                <a href="javascript:void(0)" onclick="openServiceView('verify')" class="nav-link">Verify Job</a>
-                <a href="javascript:void(0)" onclick="openServiceView('ats', 'checker')" class="nav-link">ATS Checker</a>
-                <a href="javascript:void(0)" onclick="openServiceView('ats', 'builder')" class="nav-link">Resume Maker</a>
-                <a href="javascript:void(0)" onclick="openServiceView('roadmaps')" class="nav-link">Roadmaps</a>
-                <a href="javascript:void(0)" onclick="openServiceView('tools')" class="nav-link">Tools</a>
+                <a href="javascript:void(0)" data-click="openServiceView('home')" class="nav-link">Home</a>
+                <a href="javascript:void(0)" data-click="openServiceView('verify')" class="nav-link">Verify Job</a>
+                <a href="javascript:void(0)" data-click="openServiceView('ats', 'checker')" class="nav-link">ATS Checker</a>
+                <a href="javascript:void(0)" data-click="openServiceView('ats', 'builder')" class="nav-link">Resume Maker</a>
+                <a href="javascript:void(0)" data-click="openServiceView('roadmaps')" class="nav-link">Roadmaps</a>
+                <a href="javascript:void(0)" data-click="openServiceView('tools')" class="nav-link">Tools</a>
                 <span id="auth-guest-controls">
-                    <button type="button" class="nav-link" style="background:none; border:1px solid var(--worthy-border); border-radius:980px; padding:5px 14px; cursor:pointer; font-weight:600;" onclick="openAuthModal('login')">Sign In</button>
+                    <button type="button" class="nav-link" style="background:none; border:1px solid var(--worthy-border); border-radius:980px; padding:5px 14px; cursor:pointer; font-weight:600;" data-click="openAuthModal('login')">Sign In</button>
                 </span>
                 <span id="auth-user-controls" class="hidden" style="display:inline-flex; align-items:center; gap:10px;">
                     <span id="auth-user-badge" style="font-size:0.8rem; font-weight:600; color:var(--worthy-accent); background:var(--worthy-purple); padding:4px 12px; border-radius:980px;"></span>
-                    <a href="javascript:void(0)" onclick="openServiceView('history')" class="nav-link">My Checks</a>
-                    <button type="button" class="nav-link" style="background:none; border:none; cursor:pointer; color:#B91C1C; font-weight:500;" onclick="handleLogout()">Sign Out</button>
+                    <a href="javascript:void(0)" data-click="openServiceView('history')" class="nav-link">My Checks</a>
+                    <button type="button" class="nav-link" style="background:none; border:none; cursor:pointer; color:#B91C1C; font-weight:500;" data-click="handleLogout()">Sign Out</button>
                 </span>
             </nav>
         </header>
@@ -44,7 +44,7 @@
     <!-- Subtle Apple Announcement Ribbon -->
     <div class="apple-ribbon">
         Save your resume once with your Worthy account and verify any job in seconds.
-        <a href="javascript:void(0)" onclick="openServiceView('verify')">Verify a job →</a>
+        <a href="javascript:void(0)" data-click="openServiceView('verify')">Verify a job →</a>
     </div>
 
     <div class="app-container">
@@ -69,8 +69,8 @@
                 <div class="apple-ref-right">
                     <div class="apple-ref-tagline">Know if every job is<br>worth applying.</div>
                     <div class="apple-ref-links">
-                        <a href="javascript:void(0)" onclick="openServiceView('verify')">Verify a job posting &#8599;</a>
-                        <a href="javascript:void(0)" onclick="openServiceView('ats', 'builder')">Build an ATS resume &#8599;</a>
+                        <a href="javascript:void(0)" data-click="openServiceView('verify')">Verify a job posting &#8599;</a>
+                        <a href="javascript:void(0)" data-click="openServiceView('ats', 'builder')">Build an ATS resume &#8599;</a>
                     </div>
                 </div>
             </section>
@@ -101,7 +101,7 @@
 
             <!-- Horizontal Apple Service Shelf -->
             <div class="apple-shelf reveal-on-scroll">
-                <button type="button" class="apple-shelf-item" onclick="openServiceView('verify')">
+                <button type="button" class="apple-shelf-item" data-click="openServiceView('verify')">
                     <div class="apple-shelf-icon shelf-blue">
                         <svg viewBox="0 0 48 48" fill="none" class="shelf-svg shelf-svg-verify" aria-hidden="true">
                             <path d="M24 6L39 11.8V23.2C39 32.8 32.5 40.2 24 43C15.5 40.2 9 32.8 9 23.2V11.8L24 6Z" fill="url(#wVerifyGrad)" stroke="rgba(255,255,255,0.85)" stroke-width="1.6"/>
@@ -118,7 +118,7 @@
                     <span class="apple-shelf-hint">Fraud &amp; Fit</span>
                 </button>
 
-                <button type="button" class="apple-shelf-item" onclick="openServiceView('ats', 'checker')">
+                <button type="button" class="apple-shelf-item" data-click="openServiceView('ats', 'checker')">
                     <div class="apple-shelf-icon shelf-mint">
                         <svg viewBox="0 0 48 48" fill="none" class="shelf-svg shelf-svg-ats" aria-hidden="true">
                             <rect x="11" y="7" width="26" height="34" rx="5" fill="url(#wAtsGrad)" stroke="rgba(255,255,255,0.85)" stroke-width="1.6"/>
@@ -136,7 +136,7 @@
                     <span class="apple-shelf-hint">PDF Score</span>
                 </button>
 
-                <button type="button" class="apple-shelf-item" onclick="openServiceView('ats', 'builder')">
+                <button type="button" class="apple-shelf-item" data-click="openServiceView('ats', 'builder')">
                     <div class="apple-shelf-icon shelf-amber">
                         <svg viewBox="0 0 48 48" fill="none" class="shelf-svg shelf-svg-maker" aria-hidden="true">
                             <rect x="10" y="9" width="22" height="30" rx="4.5" fill="url(#wMakerGrad)" stroke="rgba(255,255,255,0.85)" stroke-width="1.5"/>
@@ -156,7 +156,7 @@
                     <span class="apple-shelf-hint">PDF &amp; DOCX</span>
                 </button>
 
-                <button type="button" class="apple-shelf-item" onclick="openServiceView('roadmaps')">
+                <button type="button" class="apple-shelf-item" data-click="openServiceView('roadmaps')">
                     <div class="apple-shelf-icon shelf-lavender">
                         <svg viewBox="0 0 48 48" fill="none" class="shelf-svg shelf-svg-roadmap" aria-hidden="true">
                             <rect x="7" y="7" width="34" height="34" rx="10" fill="url(#wRoadGrad)" stroke="rgba(255,255,255,0.85)" stroke-width="1.5"/>
@@ -176,7 +176,7 @@
                     <span class="apple-shelf-hint">Skill Paths</span>
                 </button>
 
-                <button type="button" class="apple-shelf-item" onclick="openServiceView('tools')">
+                <button type="button" class="apple-shelf-item" data-click="openServiceView('tools')">
                     <div class="apple-shelf-icon shelf-coral">
                         <svg viewBox="0 0 48 48" fill="none" class="shelf-svg shelf-svg-tools" aria-hidden="true">
                             <rect x="7" y="7" width="34" height="34" rx="10" fill="url(#wToolsGrad)" stroke="rgba(255,255,255,0.85)" stroke-width="1.5"/>
@@ -196,7 +196,7 @@
                     <span class="apple-shelf-hint">CTC &amp; Prep</span>
                 </button>
 
-                <button type="button" class="apple-shelf-item" onclick="openServiceView('history')">
+                <button type="button" class="apple-shelf-item" data-click="openServiceView('history')">
                     <div class="apple-shelf-icon shelf-dark">
                         <svg viewBox="0 0 48 48" fill="none" class="shelf-svg shelf-svg-history" aria-hidden="true">
                             <rect x="7" y="7" width="34" height="34" rx="10" fill="url(#wHistGrad)" stroke="rgba(255,255,255,0.35)" stroke-width="1.5"/>
@@ -217,7 +217,7 @@
 
             <h2 class="apple-latest-heading reveal-on-scroll">The latest. <span>Wonderful and colourful choices.</span></h2>
             <div class="apple-showcase-grid reveal-on-scroll">
-                <button type="button" class="apple-color-card card-lavender" onclick="openServiceView('verify')">
+                <button type="button" class="apple-color-card card-lavender" data-click="openServiceView('verify')">
                     <div>
                         <span class="apple-card-eyebrow">NEW • JOB VERIFICATION</span>
                         <h3 class="apple-card-title">Verify Any Job</h3>
@@ -229,7 +229,7 @@
                     </div>
                 </button>
 
-                <button type="button" class="apple-color-card card-mint" onclick="openServiceView('ats', 'checker')">
+                <button type="button" class="apple-color-card card-mint" data-click="openServiceView('ats', 'checker')">
                     <div>
                         <span class="apple-card-eyebrow">ATS INTELLIGENCE</span>
                         <h3 class="apple-card-title">ATS Checker</h3>
@@ -241,7 +241,7 @@
                     </div>
                 </button>
 
-                <button type="button" class="apple-color-card card-yellow" onclick="openServiceView('ats', 'builder')">
+                <button type="button" class="apple-color-card card-yellow" data-click="openServiceView('ats', 'builder')">
                     <div>
                         <span class="apple-card-eyebrow">RESUME STUDIO</span>
                         <h3 class="apple-card-title">Resume Maker</h3>
@@ -253,7 +253,7 @@
                     </div>
                 </button>
 
-                <button type="button" class="apple-color-card card-sky" onclick="openServiceView('roadmaps')">
+                <button type="button" class="apple-color-card card-sky" data-click="openServiceView('roadmaps')">
                     <div>
                         <span class="apple-card-eyebrow">CAREER TREES</span>
                         <h3 class="apple-card-title">Job Roadmaps</h3>
@@ -265,7 +265,7 @@
                     </div>
                 </button>
 
-                <button type="button" class="apple-color-card card-coral" onclick="openServiceView('tools')">
+                <button type="button" class="apple-color-card card-coral" data-click="openServiceView('tools')">
                     <div>
                         <span class="apple-card-eyebrow">STANDALONE UTILITIES</span>
                         <h3 class="apple-card-title">Quick Tools</h3>
@@ -277,7 +277,7 @@
                     </div>
                 </button>
 
-                <button type="button" class="apple-color-card card-obsidian" onclick="openServiceView('history')">
+                <button type="button" class="apple-color-card card-obsidian" data-click="openServiceView('history')">
                     <div>
                         <span class="apple-card-eyebrow">WORTHY ID</span>
                         <h3 class="apple-card-title">My Saved Checks</h3>
@@ -296,16 +296,16 @@
                     <h3 style="font-size:1.35rem; font-weight:700; letter-spacing:-0.02em;">Built for candidate safety.</h3>
                     <p style="font-size:0.94rem; color:var(--worthy-text-muted); margin-top:4px;">Detect fee scams, suspicious domains, and unrealistic pay before you apply.</p>
                     <div class="apple-dual-cta">
-                        <button type="button" class="apple-btn-primary" onclick="openServiceView('verify')">Verify a Job</button>
-                        <button type="button" class="apple-btn-link" onclick="openServiceView('tools')">Learn more &rsaquo;</button>
+                        <button type="button" class="apple-btn-primary" data-click="openServiceView('verify')">Verify a Job</button>
+                        <button type="button" class="apple-btn-link" data-click="openServiceView('tools')">Learn more &rsaquo;</button>
                     </div>
                 </div>
                 <div class="apple-card">
                     <h3 style="font-size:1.35rem; font-weight:700; letter-spacing:-0.02em;">Tailor &amp; level up faster.</h3>
                     <p style="font-size:0.94rem; color:var(--worthy-text-muted); margin-top:4px;">Export an ATS-ready resume and track your skill roadmap in one place.</p>
                     <div class="apple-dual-cta">
-                        <button type="button" class="apple-btn-primary" onclick="openServiceView('ats', 'builder')">Build Resume</button>
-                        <button type="button" class="apple-btn-link" onclick="openServiceView('roadmaps')">Explore Roadmaps &rsaquo;</button>
+                        <button type="button" class="apple-btn-primary" data-click="openServiceView('ats', 'builder')">Build Resume</button>
+                        <button type="button" class="apple-btn-link" data-click="openServiceView('roadmaps')">Explore Roadmaps &rsaquo;</button>
                     </div>
                 </div>
             </div>
@@ -316,7 +316,7 @@
         <!-- ============================================================== -->
         <div id="view-verify" class="service-view hidden">
             <div class="apple-view-topbar">
-                <button type="button" class="apple-back-btn" onclick="openServiceView('home')"><i class="fa-solid fa-chevron-left"></i> All Services</button>
+                <button type="button" class="apple-back-btn" data-click="openServiceView('home')"><i class="fa-solid fa-chevron-left"></i> All Services</button>
             </div>
 
         <!-- Main Unified Input Experience Card -->
@@ -326,21 +326,21 @@
 
             <!-- Mode Selector Pills -->
             <div class="input-mode-pills">
-                <button type="button" class="mode-pill active" id="input-mode-text-btn" onclick="switchInputMode('text')">
+                <button type="button" class="mode-pill active" id="input-mode-text-btn" data-click="switchInputMode('text')">
                     <i class="fa-solid fa-paste"></i> Paste Text
                 </button>
-                <button type="button" class="mode-pill" id="input-mode-url-btn" onclick="switchInputMode('url')">
+                <button type="button" class="mode-pill" id="input-mode-url-btn" data-click="switchInputMode('url')">
                     <i class="fa-solid fa-link"></i> Job Link
                 </button>
-                <button type="button" class="mode-pill" id="input-mode-doc-btn" onclick="switchInputMode('doc')">
+                <button type="button" class="mode-pill" id="input-mode-doc-btn" data-click="switchInputMode('doc')">
                     <i class="fa-solid fa-file-pdf"></i> PDF / Doc
                 </button>
-                <button type="button" class="mode-pill" id="input-mode-img-btn" onclick="switchInputMode('img')">
+                <button type="button" class="mode-pill" id="input-mode-img-btn" data-click="switchInputMode('img')">
                     <i class="fa-solid fa-image"></i> Screenshot
                 </button>
             </div>
 
-            <form id="decision-form" onsubmit="handleDecisionSubmit(event)">
+            <form id="decision-form" data-submit="handleDecisionSubmit(event)">
                 <!-- Text Container -->
                 <div id="mode-input-text-container">
                     <textarea name="job_text" id="decision-job-text" class="main-textarea" rows="8" style="min-height:175px; resize:vertical;" placeholder="Paste anything here... job description, email offer, or listing text"></textarea>
@@ -353,22 +353,22 @@
 
                 <!-- Document Upload Container -->
                 <div id="mode-input-doc-container" class="hidden">
-                    <div class="dropzone-box" onclick="document.getElementById('decision-job-doc').click()">
+                    <div class="dropzone-box" data-click="document.getElementById('decision-job-doc').click()">
                         <i class="fa-solid fa-cloud-arrow-up dropzone-icon"></i>
                         <p style="font-size:1.05rem; font-weight:700;">Drop your job PDF, DOCX, or TXT here</p>
                         <p style="font-size:0.88rem; color:var(--worthy-text-muted); margin-top:4px;">Click to browse files</p>
-                        <input type="file" id="decision-job-doc" accept=".pdf,.docx,.txt" style="display:none;" onchange="updateFileLabel(this, 'doc-file-name')">
+                        <input type="file" id="decision-job-doc" accept=".pdf,.docx,.txt" style="display:none;" data-change="updateFileLabel(this, 'doc-file-name')">
                         <p id="doc-file-name" style="font-weight:700; color:#9333EA; margin-top:8px;"></p>
                     </div>
                 </div>
 
                 <!-- Image Upload Container -->
                 <div id="mode-input-img-container" class="hidden">
-                    <div class="dropzone-box" onclick="document.getElementById('decision-job-img').click()">
+                    <div class="dropzone-box" data-click="document.getElementById('decision-job-img').click()">
                         <i class="fa-solid fa-file-image dropzone-icon"></i>
                         <p style="font-size:1.05rem; font-weight:700;">Drop a job screenshot or image poster here</p>
                         <p style="font-size:0.88rem; color:var(--worthy-text-muted); margin-top:4px;">PNG, JPG, WEBP formats supported</p>
-                        <input type="file" id="decision-job-img" accept=".png,.jpg,.jpeg,.webp" style="display:none;" onchange="updateFileLabel(this, 'img-file-name')">
+                        <input type="file" id="decision-job-img" accept=".png,.jpg,.jpeg,.webp" style="display:none;" data-change="updateFileLabel(this, 'img-file-name')">
                         <p id="img-file-name" style="font-weight:700; color:#9333EA; margin-top:8px;"></p>
                     </div>
                 </div>
@@ -382,15 +382,15 @@
                         </div>
                     </div>
                     <input type="hidden" name="candidate_text" id="decision-cand-text" value="">
-                    <input type="file" id="profile-resume-file" accept=".pdf" style="display:none;" onchange="handleSaveResumeFile(this)">
-                    <div id="cand-pdf-dropzone" class="dropzone-box" style="padding:22px 18px;" onclick="document.getElementById('profile-resume-file').click()">
+                    <input type="file" id="profile-resume-file" accept=".pdf" style="display:none;" data-change="handleSaveResumeFile(this)">
+                    <div id="cand-pdf-dropzone" class="dropzone-box" style="padding:22px 18px;" data-click="document.getElementById('profile-resume-file').click()">
                         <i class="fa-solid fa-file-pdf dropzone-icon" style="font-size:1.75rem; margin-bottom:6px;"></i>
                         <p style="font-size:0.98rem; font-weight:700;">Upload your resume PDF (.pdf only)</p>
                         <p style="font-size:0.84rem; color:var(--worthy-text-muted); margin-top:2px;">Click to browse or replace your PDF resume</p>
                         <p id="cand-pdf-file-name" style="font-weight:700; color:#0071E3; margin-top:8px; font-size:0.88rem;"></p>
                     </div>
                     <p id="resume-persist-hint" style="font-size:0.8rem; color:var(--worthy-text-muted); margin-top:6px;">
-                        <a href="javascript:void(0)" onclick="openAuthModal('login')" style="color:#0071E3; font-weight:600;">Sign in</a> to save your PDF resume once—no need to re-upload every time.
+                        <a href="javascript:void(0)" data-click="openAuthModal('login')" style="color:#0071E3; font-weight:600;">Sign in</a> to save your PDF resume once—no need to re-upload every time.
                     </p>
                 </div>
 
@@ -464,13 +464,13 @@
             </div>
 
             <!-- Single Primary Control to View Full Analysis -->
-            <button class="check-job-btn" onclick="toggleAccordion('full-analysis-drawer')" style="background:var(--worthy-bg); color:var(--worthy-text-main); border:1.5px solid var(--worthy-border); margin-bottom:12px; font-weight:700;">
+            <button class="check-job-btn" data-click="toggleAccordion('full-analysis-drawer')" style="background:var(--worthy-bg); color:var(--worthy-text-main); border:1.5px solid var(--worthy-border); margin-bottom:12px; font-weight:700;">
                 <span>View full analysis →</span>
             </button>
 
             <div id="full-analysis-drawer" class="hidden" style="margin-top:16px;">
                 <!-- What Would Change Our Answer? Collapsible Accordion -->
-                <button class="accordion-toggle-btn" onclick="toggleAccordion('actions-details-box')" style="background:var(--worthy-yellow); color:var(--worthy-yellow-text); border:none; margin-bottom:8px;">
+                <button class="accordion-toggle-btn" data-click="toggleAccordion('actions-details-box')" style="background:var(--worthy-yellow); color:var(--worthy-yellow-text); border:none; margin-bottom:8px;">
                     <span><i class="fa-solid fa-lightbulb"></i> What would change our answer?</span>
                     <i class="fa-solid fa-chevron-down"></i>
                 </button>
@@ -481,7 +481,7 @@
                 </div>
 
                 <!-- Evidence Details Collapsible Accordion -->
-                <button class="accordion-toggle-btn" onclick="toggleAccordion('evidence-details-box')" style="background:var(--worthy-bg); border-color:var(--worthy-border); margin-bottom:8px;">
+                <button class="accordion-toggle-btn" data-click="toggleAccordion('evidence-details-box')" style="background:var(--worthy-bg); border-color:var(--worthy-border); margin-bottom:8px;">
                     <span><i class="fa-solid fa-magnifying-glass"></i> Why do we think this? (Evidence details)</span>
                     <i class="fa-solid fa-chevron-down"></i>
                 </button>
@@ -492,7 +492,7 @@
                 </div>
 
                 <!-- Job Passport & External Verification Collapsible Accordion -->
-                <button class="accordion-toggle-btn" onclick="toggleAccordion('passport-details-box')" style="background:var(--worthy-bg); border-color:var(--worthy-border); margin-bottom:8px;">
+                <button class="accordion-toggle-btn" data-click="toggleAccordion('passport-details-box')" style="background:var(--worthy-bg); border-color:var(--worthy-border); margin-bottom:8px;">
                     <span><i class="fa-solid fa-id-card"></i> Job Passport & External Verification</span>
                     <i class="fa-solid fa-chevron-down"></i>
                 </button>
@@ -512,15 +512,15 @@
                     <span id="adaptive-feedback-status" class="hidden" style="font-size:0.8rem; font-weight:700; color:#15803D; background:#DCFCE7; padding:4px 10px; border-radius:999px;"></span>
                 </div>
                 <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
-                    <button type="button" class="agent-chip" onclick="submitAdaptiveFeedback(true, null)">Accurate ✓</button>
-                    <button type="button" class="agent-chip" onclick="submitAdaptiveFeedback(false, true)">Actually a Scam ⚠</button>
-                    <button type="button" class="agent-chip" onclick="submitAdaptiveFeedback(false, false)">Actually Legit ✓</button>
+                    <button type="button" class="agent-chip" data-click="submitAdaptiveFeedback(true, null)">Accurate ✓</button>
+                    <button type="button" class="agent-chip" data-click="submitAdaptiveFeedback(false, true)">Actually a Scam ⚠</button>
+                    <button type="button" class="agent-chip" data-click="submitAdaptiveFeedback(false, false)">Actually Legit ✓</button>
                     <input type="number" step="0.5" min="0.5" max="250" id="adaptive-actual-lpa" class="main-url-input" placeholder="Actual salary (LPA, optional)" style="width:205px; padding:6px 12px; font-size:0.82rem; border-radius:980px;">
                 </div>
             </div>
 
             <!-- Check Another Job Button -->
-            <button class="check-job-btn" style="margin-top:24px; background:transparent; border:2px solid var(--worthy-text-main); color:var(--worthy-text-main);" onclick="scrollToInput()">
+            <button class="check-job-btn" style="margin-top:24px; background:transparent; border:2px solid var(--worthy-text-main); color:var(--worthy-text-main);" data-click="scrollToInput()">
                 Check another job →
             </button>
         </section>
@@ -531,7 +531,7 @@
         <!-- ============================================================== -->
         <div id="view-tools" class="service-view hidden">
             <div class="apple-view-topbar">
-                <button type="button" class="apple-back-btn" onclick="openServiceView('home')"><i class="fa-solid fa-chevron-left"></i> All Services</button>
+                <button type="button" class="apple-back-btn" data-click="openServiceView('home')"><i class="fa-solid fa-chevron-left"></i> All Services</button>
                 <span style="font-size:0.85rem; color:var(--worthy-text-muted); font-weight:600;">Quick Career Tools</span>
             </div>
         <!-- Secondary Tools Showcase Section -->
@@ -551,12 +551,12 @@
                         <h3 style="font-size:1.18rem; font-weight:700; margin-bottom:6px;">Offer Letter Scanner</h3>
                         <p style="color:var(--worthy-text-muted); font-size:0.9rem; margin-bottom:16px;">Check an offer letter or recruiter email for fee scams, domain risk, and missing clauses.</p>
                     </div>
-                    <button class="accordion-toggle-btn" style="margin-top:auto;" onclick="toggleAccordion('tool-offer-drawer')">
+                    <button class="accordion-toggle-btn" style="margin-top:auto;" data-click="toggleAccordion('tool-offer-drawer')">
                         <span>Open scanner</span>
                         <i class="fa-solid fa-chevron-down"></i>
                     </button>
                     <div id="tool-offer-drawer" class="hidden" style="margin-top:16px; padding-top:16px; border-top:1px solid var(--worthy-border);">
-                        <form id="tool-offer-form" onsubmit="handleToolOfferAudit(event)">
+                        <form id="tool-offer-form" data-submit="handleToolOfferAudit(event)">
                             <textarea id="tool-offer-text" class="main-textarea" rows="4" placeholder="Paste offer letter or recruiter message..." style="font-size:0.88rem; margin-bottom:10px;" required></textarea>
                             <button type="submit" class="check-job-btn" style="padding:11px; font-size:0.9rem; margin-top:0;">Scan Offer Letter</button>
                         </form>
@@ -573,12 +573,12 @@
                         <h3 style="font-size:1.18rem; font-weight:700; margin-bottom:6px;">In-Hand CTC Calculator</h3>
                         <p style="color:var(--worthy-text-muted); font-size:0.9rem; margin-bottom:16px;">Convert Annual CTC (LPA) into realistic monthly take-home pay after PF &amp; tax.</p>
                     </div>
-                    <button class="accordion-toggle-btn" style="margin-top:auto;" onclick="toggleAccordion('tool-ctc-drawer')">
+                    <button class="accordion-toggle-btn" style="margin-top:auto;" data-click="toggleAccordion('tool-ctc-drawer')">
                         <span>Open calculator</span>
                         <i class="fa-solid fa-chevron-down"></i>
                     </button>
                     <div id="tool-ctc-drawer" class="hidden" style="margin-top:16px; padding-top:16px; border-top:1px solid var(--worthy-border);">
-                        <form id="tool-ctc-form" onsubmit="handleToolCtcBreakdown(event)">
+                        <form id="tool-ctc-form" data-submit="handleToolCtcBreakdown(event)">
                             <input type="number" step="0.5" id="tool-ctc-lpa" class="main-url-input" placeholder="Annual CTC in LPA (e.g. 12)" style="font-size:0.88rem; margin-bottom:8px;" required>
                             <input type="number" step="1" id="tool-ctc-var" class="main-url-input" placeholder="Variable Pay % (default 10)" value="10" style="font-size:0.88rem; margin-bottom:10px;">
                             <button type="submit" class="check-job-btn" style="padding:11px; font-size:0.9rem; margin-top:0;">Calculate In-Hand</button>
@@ -596,12 +596,12 @@
                         <h3 style="font-size:1.18rem; font-weight:700; margin-bottom:6px;">Interview Prep Generator</h3>
                         <p style="color:var(--worthy-text-muted); font-size:0.9rem; margin-bottom:16px;">Get tailored technical interview questions &amp; missing-skill focus for your target role.</p>
                     </div>
-                    <button class="accordion-toggle-btn" style="margin-top:auto;" onclick="toggleAccordion('tool-prep-drawer')">
+                    <button class="accordion-toggle-btn" style="margin-top:auto;" data-click="toggleAccordion('tool-prep-drawer')">
                         <span>Open generator</span>
                         <i class="fa-solid fa-chevron-down"></i>
                     </button>
                     <div id="tool-prep-drawer" class="hidden" style="margin-top:16px; padding-top:16px; border-top:1px solid var(--worthy-border);">
-                        <form id="tool-prep-form" onsubmit="handleToolInterviewPrep(event)">
+                        <form id="tool-prep-form" data-submit="handleToolInterviewPrep(event)">
                             <select id="tool-prep-role" class="main-url-input" style="font-size:0.88rem; margin-bottom:8px;">
                                 <option value="backend-python">Backend Python Engineer</option>
                                 <option value="fullstack-js">Full Stack JS / React</option>
@@ -629,7 +629,7 @@
         <!-- ============================================================== -->
         <div id="view-history" class="service-view hidden">
             <div class="apple-view-topbar">
-                <button type="button" class="apple-back-btn" onclick="openServiceView('home')"><i class="fa-solid fa-chevron-left"></i> All Services</button>
+                <button type="button" class="apple-back-btn" data-click="openServiceView('home')"><i class="fa-solid fa-chevron-left"></i> All Services</button>
                 <span style="font-size:0.85rem; color:var(--worthy-text-muted); font-weight:600;">Saved Job Passports</span>
             </div>
         <!-- Saved Job History Section (Visible when signed in) -->
@@ -637,7 +637,7 @@
             <div style="background:white; border:1px solid var(--worthy-border); border-radius:20px; padding:28px;">
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
                     <h3 style="font-size:1.35rem; font-weight:800;"><i class="fa-solid fa-clock-rotate-left" style="color:var(--worthy-accent);"></i> My Saved Job Checks</h3>
-                    <button type="button" onclick="loadUserHistory()" style="font-size:0.85rem; padding:6px 12px; border-radius:8px; border:1px solid var(--worthy-border); background:var(--worthy-bg); cursor:pointer; font-weight:600;">Refresh</button>
+                    <button type="button" data-click="loadUserHistory()" style="font-size:0.85rem; padding:6px 12px; border-radius:8px; border:1px solid var(--worthy-border); background:var(--worthy-bg); cursor:pointer; font-weight:600;">Refresh</button>
                 </div>
                 <div id="user-history-list" style="display:grid; gap:12px;"></div>
             </div>
@@ -645,7 +645,7 @@
         <div id="history-guest-prompt" class="hidden" style="background:var(--worthy-bg); border-radius:20px; padding:32px; text-align:center;">
             <h3 style="font-size:1.25rem; font-weight:700; margin-bottom:8px;">Sign in to view your saved job checks</h3>
             <p style="color:var(--worthy-text-muted); margin-bottom:16px;">Your verified job passports and resume stay saved under your account.</p>
-            <button type="button" class="cta-button-nav" onclick="openAuthModal('login')">Sign In</button>
+            <button type="button" class="cta-button-nav" data-click="openAuthModal('login')">Sign In</button>
         </div>
         </div>
 
@@ -654,7 +654,7 @@
         <!-- ============================================================== -->
         <div id="view-ats" class="service-view hidden">
             <div class="apple-view-topbar">
-                <button type="button" class="apple-back-btn" onclick="openServiceView('home')"><i class="fa-solid fa-chevron-left"></i> All Services</button>
+                <button type="button" class="apple-back-btn" data-click="openServiceView('home')"><i class="fa-solid fa-chevron-left"></i> All Services</button>
                 <span style="font-size:0.85rem; color:var(--worthy-text-muted); font-weight:600;">ATS &amp; Resume Studio</span>
             </div>
         <!-- Phase C1: ATS Checker & Resume Maker Studio -->
@@ -666,25 +666,25 @@
 
             <div style="background:var(--worthy-bg); border:1px solid rgba(0,0,0,0.05); border-radius:24px; padding:32px;">
                 <div style="display:flex; gap:10px; margin-bottom:22px; flex-wrap:wrap;">
-                    <button type="button" id="ats-tab-checker" class="mode-pill active" onclick="switchAtsTab('checker')">
+                    <button type="button" id="ats-tab-checker" class="mode-pill active" data-click="switchAtsTab('checker')">
                         <i class="fa-solid fa-magnifying-glass-chart"></i> ATS Score Checker
                     </button>
-                    <button type="button" id="ats-tab-builder" class="mode-pill" onclick="switchAtsTab('builder')">
+                    <button type="button" id="ats-tab-builder" class="mode-pill" data-click="switchAtsTab('builder')">
                         <i class="fa-solid fa-file-pen"></i> ATS Resume Maker
                     </button>
                 </div>
 
                 <!-- Tab 1: ATS Score Checker (PDF Only) -->
                 <div id="ats-panel-checker">
-                    <form onsubmit="handleAtsScore(event)">
+                    <form data-submit="handleAtsScore(event)">
                         <div class="apple-bento-2">
                             <div>
                                 <label style="display:block; font-size:0.9rem; font-weight:700; margin-bottom:8px;">Upload Resume PDF (.pdf only)</label>
-                                <div class="dropzone-box" style="padding:32px 20px;" onclick="document.getElementById('ats-pdf-file').click()">
+                                <div class="dropzone-box" style="padding:32px 20px;" data-click="document.getElementById('ats-pdf-file').click()">
                                     <i class="fa-solid fa-file-pdf dropzone-icon" style="color:#DC2626;"></i>
                                     <p style="font-size:1rem; font-weight:700;">Drop your PDF resume here</p>
                                     <p style="font-size:0.84rem; color:var(--worthy-text-muted); margin-top:4px;">Supports digital &amp; scanned PDFs (max 10 MB)</p>
-                                    <input type="file" id="ats-pdf-file" accept=".pdf,application/pdf" style="display:none;" onchange="updateFileLabel(this, 'ats-pdf-name')">
+                                    <input type="file" id="ats-pdf-file" accept=".pdf,application/pdf" style="display:none;" data-change="updateFileLabel(this, 'ats-pdf-name')">
                                     <p id="ats-pdf-name" style="font-weight:700; color:var(--worthy-accent); margin-top:8px;"></p>
                                 </div>
                             </div>
@@ -702,24 +702,24 @@
                 <div id="ats-panel-builder" class="hidden">
                     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; flex-wrap:wrap; gap:8px;">
                         <p style="font-size:0.9rem; color:var(--worthy-text-muted);">Strict ATS-defined single-column templates • Exports strictly under 10 MB.</p>
-                        <button type="button" onclick="prefillResumeBuilder()" style="font-size:0.85rem; padding:6px 12px; border-radius:8px; border:1px solid var(--worthy-border); background:var(--worthy-bg); cursor:pointer; font-weight:700;">Auto-fill from Saved Profile</button>
+                        <button type="button" data-click="prefillResumeBuilder()" style="font-size:0.85rem; padding:6px 12px; border-radius:8px; border:1px solid var(--worthy-border); background:var(--worthy-bg); cursor:pointer; font-weight:700;">Auto-fill from Saved Profile</button>
                     </div>
                     <input type="hidden" id="rb-template" value="classic_ats">
                     <div class="rb-template-grid" id="rb-template-selector">
-                        <button type="button" class="rb-template-pill active" onclick="selectResumeTemplate('classic_ats', this)">
+                        <button type="button" class="rb-template-pill active" data-click="selectResumeTemplate('classic_ats', this)">
                             <strong>Classic ATS</strong>
                             <span>Standard dividers &amp; hierarchy</span>
                         </button>
-                        <button type="button" class="rb-template-pill" onclick="selectResumeTemplate('modern_tech', this)">
+                        <button type="button" class="rb-template-pill" data-click="selectResumeTemplate('modern_tech', this)">
                             <strong>Modern Tech ATS</strong>
                             <span>Engineering stack &amp; impact</span>
                         </button>
-                        <button type="button" class="rb-template-pill" onclick="selectResumeTemplate('executive_clean', this)">
+                        <button type="button" class="rb-template-pill" data-click="selectResumeTemplate('executive_clean', this)">
                             <strong>Executive Minimal ATS</strong>
                             <span>Refined serif &amp; leadership</span>
                         </button>
                     </div>
-                    <form id="resume-builder-form" onsubmit="handleBuildResume(event)">
+                    <form id="resume-builder-form" data-submit="handleBuildResume(event)">
                         <div class="rb-form-grid-2">
                             <input type="text" id="rb-name" class="main-url-input" placeholder="Full Name *" required>
                             <input type="text" id="rb-role" class="main-url-input" placeholder="Target Role (e.g. Backend Python Developer)">
@@ -738,14 +738,14 @@
                         </div>
                         <div style="display:flex; gap:10px; flex-wrap:wrap;">
                             <button type="submit" class="check-job-btn" style="flex:2; margin-top:0;">Generate &amp; Score ATS Resume</button>
-                            <button type="button" onclick="exportBuiltResume('pdf')" style="flex:1; padding:12px; border-radius:12px; border:1.5px solid var(--worthy-border); background:white; font-weight:700; cursor:pointer;">Download PDF</button>
-                            <button type="button" onclick="exportBuiltResume('docx')" style="flex:1; padding:12px; border-radius:12px; border:1.5px solid var(--worthy-border); background:white; font-weight:700; cursor:pointer;">Download DOCX</button>
+                            <button type="button" data-click="exportBuiltResume('pdf')" style="flex:1; padding:12px; border-radius:12px; border:1.5px solid var(--worthy-border); background:white; font-weight:700; cursor:pointer;">Download PDF</button>
+                            <button type="button" data-click="exportBuiltResume('docx')" style="flex:1; padding:12px; border-radius:12px; border:1.5px solid var(--worthy-border); background:white; font-weight:700; cursor:pointer;">Download DOCX</button>
                         </div>
                     </form>
                     <div id="rb-preview-box" class="hidden" style="margin-top:18px; padding:18px; background:var(--worthy-bg); border-radius:16px;">
                         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
                             <strong id="rb-ats-badge" style="font-size:1rem;"></strong>
-                            <button type="button" onclick="useBuiltResumeInChecker()" style="font-size:0.85rem; padding:6px 12px; border-radius:8px; border:none; background:var(--worthy-purple); color:var(--worthy-purple-text); font-weight:700; cursor:pointer;">Use in Job Checker →</button>
+                            <button type="button" data-click="useBuiltResumeInChecker()" style="font-size:0.85rem; padding:6px 12px; border-radius:8px; border:none; background:var(--worthy-purple); color:var(--worthy-purple-text); font-weight:700; cursor:pointer;">Use in Job Checker →</button>
                         </div>
                         <div id="rb-preview-paper" class="rb-preview-paper rb-theme-classic_ats"></div>
                     </div>
@@ -759,7 +759,7 @@
         <!-- ============================================================== -->
         <div id="view-roadmaps" class="service-view hidden">
             <div class="apple-view-topbar">
-                <button type="button" class="apple-back-btn" onclick="openServiceView('home')"><i class="fa-solid fa-chevron-left"></i> All Services</button>
+                <button type="button" class="apple-back-btn" data-click="openServiceView('home')"><i class="fa-solid fa-chevron-left"></i> All Services</button>
                 <span style="font-size:0.85rem; color:var(--worthy-text-muted); font-weight:600;">Interactive Career Roadmaps</span>
             </div>
         <!-- Phase C2: Career Roadmaps & Learning Resources -->
@@ -773,17 +773,17 @@
                 <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:14px;">
                     <span style="font-size:0.86rem; font-weight:700; color:var(--worthy-text-muted); text-transform:uppercase; letter-spacing:0.04em;">Experience Level</span>
                     <div id="roadmap-level-pills" class="input-mode-pills" style="margin-bottom:0; max-width:460px; width:100%;">
-                        <button type="button" class="mode-pill active" onclick="setRoadmapLevel('beginner', this)">Beginner</button>
-                        <button type="button" class="mode-pill" onclick="setRoadmapLevel('intermediate', this)">Intermediate</button>
-                        <button type="button" class="mode-pill" onclick="setRoadmapLevel('experienced', this)">Experienced</button>
+                        <button type="button" class="mode-pill active" data-click="setRoadmapLevel('beginner', this)">Beginner</button>
+                        <button type="button" class="mode-pill" data-click="setRoadmapLevel('intermediate', this)">Intermediate</button>
+                        <button type="button" class="mode-pill" data-click="setRoadmapLevel('experienced', this)">Experienced</button>
                     </div>
                 </div>
                 <div id="roadmap-role-pills" style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:20px;">
-                    <button type="button" class="mode-pill active" onclick="loadRoadmap('backend-python', this)">Backend Python</button>
-                    <button type="button" class="mode-pill" onclick="loadRoadmap('fullstack-js', this)">Full Stack JS / React</button>
-                    <button type="button" class="mode-pill" onclick="loadRoadmap('java-springboot', this)">Java &amp; Spring Boot</button>
-                    <button type="button" class="mode-pill" onclick="loadRoadmap('data-ml-ai', this)">Data Science &amp; ML/AI</button>
-                    <button type="button" class="mode-pill" onclick="loadRoadmap('devops-cloud', this)">DevOps &amp; Cloud</button>
+                    <button type="button" class="mode-pill active" data-click="loadRoadmap('backend-python', this)">Backend Python</button>
+                    <button type="button" class="mode-pill" data-click="loadRoadmap('fullstack-js', this)">Full Stack JS / React</button>
+                    <button type="button" class="mode-pill" data-click="loadRoadmap('java-springboot', this)">Java &amp; Spring Boot</button>
+                    <button type="button" class="mode-pill" data-click="loadRoadmap('data-ml-ai', this)">Data Science &amp; ML/AI</button>
+                    <button type="button" class="mode-pill" data-click="loadRoadmap('devops-cloud', this)">DevOps &amp; Cloud</button>
                 </div>
                 <div id="roadmap-content-box">
                     <p style="color:var(--worthy-text-muted); font-size:0.95rem;">Loading roadmap...</p>
@@ -793,24 +793,24 @@
         </div>
 
         <!-- roadmap.sh-style Node Detail Side Drawer -->
-        <div id="roadmap-node-drawer" class="rm-drawer-backdrop hidden" onclick="if(event.target===this) closeRoadmapDrawer()">
+        <div id="roadmap-node-drawer" class="rm-drawer-backdrop hidden" data-click="if(event.target===this) closeRoadmapDrawer()">
             <div class="rm-drawer-panel">
                 <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px;">
                     <div>
                         <span id="rm-drawer-priority" style="font-size:0.75rem; font-weight:800; text-transform:uppercase; padding:3px 9px; border-radius:999px; background:#F3E8FF; color:#6B21A8;">CORE</span>
                         <h3 id="rm-drawer-title" style="font-size:1.35rem; font-weight:800; margin-top:8px;">Topic</h3>
                     </div>
-                    <button type="button" onclick="closeRoadmapDrawer()" style="background:none; border:none; font-size:1.4rem; cursor:pointer; color:var(--worthy-text-muted);">&times;</button>
+                    <button type="button" data-click="closeRoadmapDrawer()" style="background:none; border:none; font-size:1.4rem; cursor:pointer; color:var(--worthy-text-muted);">&times;</button>
                 </div>
                 <p id="rm-drawer-desc" style="font-size:0.94rem; color:var(--worthy-text-muted); line-height:1.55;"></p>
                 <div id="rm-drawer-level-tip" style="font-size:0.86rem; background:#E8F2FF; color:#0066CC; padding:10px 12px; border-radius:12px; font-weight:600;"></div>
                 <div>
                     <strong style="font-size:0.86rem; display:block; margin-bottom:8px;">Your Progress Status</strong>
                     <div style="display:flex; gap:8px; flex-wrap:wrap;" id="rm-drawer-status-btns">
-                        <button type="button" class="rm-status-btn" data-status="done" onclick="setRoadmapNodeStatus('done')">✓ Done</button>
-                        <button type="button" class="rm-status-btn" data-status="in_progress" onclick="setRoadmapNodeStatus('in_progress')">⏳ In Progress</button>
-                        <button type="button" class="rm-status-btn" data-status="todo" onclick="setRoadmapNodeStatus('todo')">○ To Learn</button>
-                        <button type="button" class="rm-status-btn" data-status="skip" onclick="setRoadmapNodeStatus('skip')">Skip</button>
+                        <button type="button" class="rm-status-btn" data-status="done" data-click="setRoadmapNodeStatus('done')">✓ Done</button>
+                        <button type="button" class="rm-status-btn" data-status="in_progress" data-click="setRoadmapNodeStatus('in_progress')">⏳ In Progress</button>
+                        <button type="button" class="rm-status-btn" data-status="todo" data-click="setRoadmapNodeStatus('todo')">○ To Learn</button>
+                        <button type="button" class="rm-status-btn" data-status="skip" data-click="setRoadmapNodeStatus('skip')">Skip</button>
                     </div>
                 </div>
                 <div>
@@ -848,11 +848,11 @@
             </div>
 
             <div class="input-mode-pills" style="margin-bottom:18px;">
-                <button type="button" id="auth-tab-login" class="mode-pill active" onclick="switchAuthTab('login')">Sign In</button>
-                <button type="button" id="auth-tab-register" class="mode-pill" onclick="switchAuthTab('register')">Create Account</button>
+                <button type="button" id="auth-tab-login" class="mode-pill active" data-click="switchAuthTab('login')">Sign In</button>
+                <button type="button" id="auth-tab-register" class="mode-pill" data-click="switchAuthTab('register')">Create Account</button>
             </div>
 
-            <form id="auth-form" onsubmit="handleAuthSubmit(event)">
+            <form id="auth-form" data-submit="handleAuthSubmit(event)">
                 <div id="auth-name-group" class="hidden" style="margin-bottom:12px;">
                     <input type="text" id="auth-name" class="main-url-input" placeholder="Full Name" style="font-size:0.95rem;">
                 </div>
@@ -867,7 +867,7 @@
             </form>
 
             <div style="margin-top:18px; text-align:center;">
-                <button type="button" onclick="continueAsGuestWithGate()" style="background:none; border:none; color:#0066CC; font-size:0.86rem; font-weight:500; cursor:pointer;">
+                <button type="button" data-click="continueAsGuestWithGate()" style="background:none; border:none; color:#0066CC; font-size:0.86rem; font-weight:500; cursor:pointer;">
                     Continue as Guest &rsaquo;
                 </button>
             </div>
@@ -875,7 +875,7 @@
     </div>
 
     <!-- Phase D: Aria (Worthy Career Coach) Apple Intelligence Floating Launcher & Drawer -->
-    <button type="button" id="agent-fab" class="agent-fab" onclick="toggleAgentDrawer()" aria-label="Open Aria, Worthy Career Coach">
+    <button type="button" id="agent-fab" class="agent-fab" data-click="toggleAgentDrawer()" aria-label="Open Aria, Worthy Career Coach">
         <span class="aria-orb-dot" aria-hidden="true"></span>
         <span>Ask Aria</span>
     </button>
@@ -894,8 +894,8 @@
                 </div>
             </div>
             <div class="agent-head-actions">
-                <button type="button" class="agent-head-btn" onclick="clearAgentChat()" title="New conversation">Reset</button>
-                <button type="button" class="agent-head-close" onclick="toggleAgentDrawer()" aria-label="Close Aria">&times;</button>
+                <button type="button" class="agent-head-btn" data-click="clearAgentChat()" title="New conversation">Reset</button>
+                <button type="button" class="agent-head-close" data-click="toggleAgentDrawer()" aria-label="Close Aria">&times;</button>
             </div>
         </div>
 
@@ -904,12 +904,12 @@
         </div>
 
         <div class="agent-chips">
-            <button type="button" class="agent-chip" onclick="sendAgentPrompt('Compare my saved job checks and recommend the safest best-fit one')">Compare saved jobs</button>
-            <button type="button" class="agent-chip" onclick="sendAgentPrompt('How can I improve my resume for ATS?')">ATS tips</button>
-            <button type="button" class="agent-chip" onclick="sendAgentPrompt('Build a 2-week study plan from my current roadmap')">Roadmap plan</button>
+            <button type="button" class="agent-chip" data-click="sendAgentPrompt('Compare my saved job checks and recommend the safest best-fit one')">Compare saved jobs</button>
+            <button type="button" class="agent-chip" data-click="sendAgentPrompt('How can I improve my resume for ATS?')">ATS tips</button>
+            <button type="button" class="agent-chip" data-click="sendAgentPrompt('Build a 2-week study plan from my current roadmap')">Roadmap plan</button>
         </div>
 
-        <form class="agent-input-row" onsubmit="handleAgentSend(event)">
+        <form class="agent-input-row" data-submit="handleAgentSend(event)">
             <input type="text" id="agent-input" class="agent-input" placeholder="Ask Aria anything about your career..." autocomplete="off" required>
             <button type="submit" id="agent-send-btn" class="agent-send-btn" aria-label="Send message">
                 <i class="fa-solid fa-arrow-up"></i>

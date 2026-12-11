@@ -68,7 +68,12 @@ app.config['SECRET_KEY'] = _env_secret
 app.config['MAX_CONTENT_LENGTH'] = 10 * 1024 * 1024  # 10 MB Limit
 app.config['SESSION_COOKIE_HTTPONLY'] = True
 app.config['SESSION_COOKIE_SAMESITE'] = 'Lax'
-app.config['SESSION_COOKIE_SECURE'] = os.environ.get('FORCE_HTTPS', 'False').lower() == 'true'
+_is_prod_https = (
+    os.environ.get('FORCE_HTTPS', '').lower() == 'true'
+    or os.environ.get('RENDER', '').lower() == 'true'
+    or os.environ.get('FLASK_ENV', '').lower() == 'production'
+)
+app.config['SESSION_COOKIE_SECURE'] = _is_prod_https
 ALLOWED_EXTENSIONS = {'pdf', 'docx', 'txt', 'png', 'jpg', 'jpeg', 'webp'}
 
 # Rate Limiting Tracker (bounded to prevent unbounded memory growth)
@@ -157,7 +162,7 @@ def apply_security_headers(response):
         response.headers['Strict-Transport-Security'] = 'max-age=31536000; includeSubDomains'
     response.headers['Content-Security-Policy'] = (
         "default-src 'self'; "
-        "script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; "
+        "script-src 'self' https://cdnjs.cloudflare.com; "
         "style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; "
         "font-src 'self' https://cdnjs.cloudflare.com; "
         "img-src 'self' data: https:; "
